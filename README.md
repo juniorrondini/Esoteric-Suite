@@ -21,12 +21,10 @@
   <img alt="Lua" src="https://img.shields.io/badge/Lua-111827?logo=lua&logoColor=F8FAFC">
   <img alt="Haskell" src="https://img.shields.io/badge/Haskell-111827?logo=haskell&logoColor=F8FAFC">
   <img alt="Nim" src="https://img.shields.io/badge/Nim-111827?logo=nim&logoColor=F8FAFC">
+  <img alt="Prolog" src="https://img.shields.io/badge/Prolog-111827?logo=prolog&logoColor=F8FAFC">
   <img alt="Fortran" src="https://img.shields.io/badge/Fortran-111827?logo=fortran&logoColor=F8FAFC">
-  <img alt="GNU" src="https://img.shields.io/badge/GNU%20toolchains-111827?logo=gnu&logoColor=F8FAFC">
-</p>
-
-<p align="center">
-  <img src="assets/esolang-periodic-table.svg" alt="Periodic table of 50 esoteric languages represented in Esoteric Suite" width="100%">
+  <img alt="COBOL" src="https://img.shields.io/badge/COBOL-111827?logo=ibm&logoColor=F8FAFC">
+  <img alt="GNU toolchains" src="https://img.shields.io/badge/GNU%20toolchains-111827?logo=gnu&logoColor=F8FAFC">
 </p>
 
 <p align="center">
@@ -45,6 +43,82 @@ Esoteric Suite is a viral open-source toolkit and language museum: real utilitie
 
 The rule is simple: the language can be ridiculous, but the repository cannot be sloppy.
 
+## Language Wall
+
+The project now covers the full 50-language atrocity list. Languages with recognizable ecosystem logos use real badge logos where available; the more obscure esolangs use clean monogram badges so the wall stays readable on GitHub.
+
+### Full Tool Runtimes
+
+<p align="center">
+  <img alt="Brainfuck" src="https://img.shields.io/badge/BF-Brainfuck-22C55E?style=for-the-badge">
+  <img alt="Whitespace" src="https://img.shields.io/badge/WS-Whitespace-F59E0B?style=for-the-badge">
+  <img alt="Befunge" src="https://img.shields.io/badge/%3E%3C-Befunge-8B5CF6?style=for-the-badge">
+  <img alt="LOLCODE" src="https://img.shields.io/badge/LOL-LOLCODE-22C55E?style=for-the-badge">
+  <img alt="Chef" src="https://img.shields.io/badge/Chef-Recipe%20Code-EF4444?style=for-the-badge">
+  <img alt="ArnoldC" src="https://img.shields.io/badge/AC-ArnoldC-8B5CF6?style=for-the-badge">
+  <img alt="Rockstar" src="https://img.shields.io/badge/RS-Rockstar-F59E0B?style=for-the-badge">
+</p>
+
+### Recognizable Ecosystem Logos
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="Lua" src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white">
+  <img alt="Haskell" src="https://img.shields.io/badge/Haskell-5D4F85?style=for-the-badge&logo=haskell&logoColor=white">
+  <img alt="Nim" src="https://img.shields.io/badge/Nim-FFE953?style=for-the-badge&logo=nim&logoColor=111827">
+  <img alt="Fortran" src="https://img.shields.io/badge/Fortran-734F96?style=for-the-badge&logo=fortran&logoColor=white">
+  <img alt="Prolog" src="https://img.shields.io/badge/Prolog-E61B23?style=for-the-badge&logo=prolog&logoColor=white">
+  <img alt="COBOL" src="https://img.shields.io/badge/COBOL-052FAD?style=for-the-badge&logo=ibm&logoColor=white">
+</p>
+
+### Esolang Zoo Badges
+
+<p align="center">
+  <img alt="Malbolge" src="https://img.shields.io/badge/01-Malbolge-EF4444?style=flat-square">
+  <img alt="INTERCAL" src="https://img.shields.io/badge/02-INTERCAL-8B5CF6?style=flat-square">
+  <img alt="Piet" src="https://img.shields.io/badge/05-Piet-F59E0B?style=flat-square">
+  <img alt="Shakespeare Programming Language" src="https://img.shields.io/badge/08-Shakespeare-22C55E?style=flat-square">
+  <img alt="Ook!" src="https://img.shields.io/badge/11-Ook!-EF4444?style=flat-square">
+  <img alt="Cow" src="https://img.shields.io/badge/12-Cow-8B5CF6?style=flat-square">
+  <img alt="Chicken" src="https://img.shields.io/badge/13-Chicken-F59E0B?style=flat-square">
+  <img alt="Velato" src="https://img.shields.io/badge/14-Velato-22C55E?style=flat-square">
+  <img alt="Beatnik" src="https://img.shields.io/badge/15-Beatnik-EF4444?style=flat-square">
+  <img alt="BQN" src="https://img.shields.io/badge/16-BQN-8B5CF6?style=flat-square">
+  <img alt="GolfScript" src="https://img.shields.io/badge/17-GolfScript-F59E0B?style=flat-square">
+  <img alt="Jelly" src="https://img.shields.io/badge/18-Jelly-22C55E?style=flat-square">
+  <img alt="05AB1E" src="https://img.shields.io/badge/19-05AB1E-EF4444?style=flat-square">
+  <img alt="Pyth" src="https://img.shields.io/badge/20-Pyth-8B5CF6?style=flat-square">
+  <img alt="Brachylog" src="https://img.shields.io/badge/21-Brachylog-F59E0B?style=flat-square">
+  <img alt="Vyxal" src="https://img.shields.io/badge/22-Vyxal-22C55E?style=flat-square">
+  <img alt="HQ9+" src="https://img.shields.io/badge/23-HQ9+-EF4444?style=flat-square">
+  <img alt="Glass" src="https://img.shields.io/badge/24-Glass-8B5CF6?style=flat-square">
+  <img alt="FALSE" src="https://img.shields.io/badge/25-FALSE-F59E0B?style=flat-square">
+  <img alt="Unlambda" src="https://img.shields.io/badge/26-Unlambda-22C55E?style=flat-square">
+  <img alt="Lazy K" src="https://img.shields.io/badge/27-Lazy%20K-EF4444?style=flat-square">
+  <img alt="SKI combinator calculus" src="https://img.shields.io/badge/28-SKI-8B5CF6?style=flat-square">
+  <img alt="Thue" src="https://img.shields.io/badge/29-Thue-F59E0B?style=flat-square">
+  <img alt="Underload" src="https://img.shields.io/badge/30-Underload-22C55E?style=flat-square">
+  <img alt="Befunge-98" src="https://img.shields.io/badge/31-Befunge--98-EF4444?style=flat-square">
+  <img alt="Turing Tarpit" src="https://img.shields.io/badge/32-Turing%20Tarpit-8B5CF6?style=flat-square">
+  <img alt="Taxi" src="https://img.shields.io/badge/33-Taxi-F59E0B?style=flat-square">
+  <img alt="TrumpScript" src="https://img.shields.io/badge/35-TrumpScript-22C55E?style=flat-square">
+  <img alt="Emojicode" src="https://img.shields.io/badge/36-Emojicode-EF4444?style=flat-square">
+  <img alt="DreamBerd" src="https://img.shields.io/badge/37-DreamBerd-8B5CF6?style=flat-square">
+  <img alt="COWSEL" src="https://img.shields.io/badge/38-COWSEL-F59E0B?style=flat-square">
+  <img alt="Whenever" src="https://img.shields.io/badge/39-Whenever-22C55E?style=flat-square">
+  <img alt="INTERCAL-72" src="https://img.shields.io/badge/40-INTERCAL--72-EF4444?style=flat-square">
+  <img alt="Binary Lambda Calculus" src="https://img.shields.io/badge/41-BLC-8B5CF6?style=flat-square">
+  <img alt="PATH" src="https://img.shields.io/badge/42-PATH-F59E0B?style=flat-square">
+  <img alt="Fugue" src="https://img.shields.io/badge/43-Fugue-22C55E?style=flat-square">
+  <img alt="Hexagony" src="https://img.shields.io/badge/44-Hexagony-EF4444?style=flat-square">
+  <img alt="Labyrinth" src="https://img.shields.io/badge/45-Labyrinth-8B5CF6?style=flat-square">
+  <img alt="Marbelous" src="https://img.shields.io/badge/46-Marbelous-F59E0B?style=flat-square">
+  <img alt="Befunjit" src="https://img.shields.io/badge/47-Befunjit-22C55E?style=flat-square">
+  <img alt="Kipple" src="https://img.shields.io/badge/48-Kipple-EF4444?style=flat-square">
+  <img alt="Mouse" src="https://img.shields.io/badge/49-Mouse-8B5CF6?style=flat-square">
+  <img alt="Whenever++" src="https://img.shields.io/badge/50-Whenever++-F59E0B?style=flat-square">
+</p>
+
 ## Why This Exists
 
 Because a normal portfolio says "I know Python." This one says "I made payroll in COBOL, a todo app in LOLCODE, a password vault out of whitespace, and then cataloged 50 esolangs without duplicating modules."
@@ -55,6 +129,14 @@ Because a normal portfolio says "I know Python." This one says "I made payroll i
   <img src="assets/language-wall.svg" alt="Original language loadout" width="49%">
   <img src="assets/screenshot-api.svg" alt="Brainfuck API screenshot" width="49%">
 </p>
+
+<details>
+  <summary><strong>Open the legacy periodic-table SVG</strong></summary>
+  <p>This asset is kept for sharing, but the README uses badge rows above because they wrap more reliably on GitHub.</p>
+  <p align="center">
+    <img src="assets/esolang-periodic-table.svg" alt="Periodic table of 50 esoteric languages represented in Esoteric Suite" width="100%">
+  </p>
+</details>
 
 ## Full Tools
 
