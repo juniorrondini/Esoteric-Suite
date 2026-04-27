@@ -1,0 +1,52 @@
+<svg width="1400" height="420" viewBox="0 0 1400 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Esoteric Suite</title>
+  <desc id="desc">Useful tools written in the most useless languages possible.</desc>
+  <defs>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0F14"/>
+      <stop offset="0.55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#0B0F14"/>
+    </linearGradient>
+    <filter id="glitch">
+      <feDropShadow dx="-3" dy="0" stdDeviation="0" flood-color="#22C55E" flood-opacity="0.65"/>
+      <feDropShadow dx="3" dy="0" stdDeviation="0" flood-color="#8B5CF6" flood-opacity="0.65"/>
+    </filter>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" stroke="#F8FAFC" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1400" height="420" fill="url(#scan)"/>
+  <rect width="1400" height="420" fill="url(#grid)"/>
+  <path d="M0 82H1400" stroke="#22C55E" stroke-opacity="0.25"/>
+  <path d="M0 338H1400" stroke="#8B5CF6" stroke-opacity="0.22"/>
+  <g transform="translate(90 82)">
+    <rect x="0" y="0" width="250" height="250" rx="18" fill="#0B0F14" stroke="#22C55E" stroke-width="3"/>
+    <rect x="32" y="172" width="186" height="48" rx="8" fill="#111827" stroke="#F8FAFC" stroke-opacity="0.35"/>
+    <rect x="51" y="189" width="24" height="12" fill="#22C55E"/>
+    <rect x="84" y="189" width="24" height="12" fill="#8B5CF6"/>
+    <rect x="117" y="189" width="24" height="12" fill="#F59E0B"/>
+    <rect x="150" y="189" width="24" height="12" fill="#EF4444"/>
+    <rect x="183" y="189" width="16" height="12" fill="#F8FAFC"/>
+    <path d="M82 86C82 50 108 31 126 31C144 31 170 50 170 86V113C170 137 151 154 126 154C101 154 82 137 82 113V86Z" fill="#F8FAFC"/>
+    <circle cx="109" cy="93" r="13" fill="#0B0F14"/>
+    <circle cx="143" cy="93" r="13" fill="#0B0F14"/>
+    <path d="M126 105L116 127H136L126 105Z" fill="#0B0F14"/>
+    <path d="M103 145H149V160H103V145Z" fill="#F8FAFC"/>
+    <path d="M112 145V160M126 145V160M140 145V160" stroke="#0B0F14" stroke-width="3"/>
+    <path d="M55 56H22V35H75" stroke="#22C55E" stroke-width="7" stroke-linecap="square"/>
+    <path d="M195 195H228V216H175" stroke="#8B5CF6" stroke-width="7" stroke-linecap="square"/>
+    <path d="M41 233H105" stroke="#EF4444" stroke-width="6"/>
+    <path d="M154 18H214" stroke="#F59E0B" stroke-width="6"/>
+  </g>
+  <g filter="url(#glitch)">
+    <text x="390" y="174" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="0">Esoteric Suite</text>
+    <text x="394" y="232" fill="#22C55E" font-family="JetBrains Mono, Consolas, monospace" font-size="28" font-weight="600">Useful tools written in the most useless languages possible.</text>
+  </g>
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="20">
+    <text x="398" y="304" fill="#F59E0B">$ curl /hello</text>
+    <text x="398" y="336" fill="#F8FAFC">Hello from Brainfuck API</text>
+    <text x="780" y="304" fill="#8B5CF6">todo add "Learn Brainfuck"</text>
+    <text x="780" y="336" fill="#22C55E">Added successfully</text>
+  </g>
+</svg>
+

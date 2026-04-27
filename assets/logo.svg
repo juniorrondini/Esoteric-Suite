@@ -1,0 +1,24 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Esoteric Suite logo</title>
+  <desc id="desc">Cyberpunk developer skull with keyboard and glitch marks.</desc>
+  <rect width="512" height="512" rx="56" fill="#0B0F14"/>
+  <path d="M56 96H456" stroke="#22C55E" stroke-opacity="0.3" stroke-width="4"/>
+  <path d="M56 416H456" stroke="#8B5CF6" stroke-opacity="0.3" stroke-width="4"/>
+  <path d="M164 176C164 109 211 78 256 78C301 78 348 109 348 176V236C348 290 309 328 256 328C203 328 164 290 164 236V176Z" fill="#F8FAFC"/>
+  <circle cx="220" cy="214" r="31" fill="#0B0F14"/>
+  <circle cx="292" cy="214" r="31" fill="#0B0F14"/>
+  <path d="M256 238L234 284H278L256 238Z" fill="#0B0F14"/>
+  <path d="M204 314H308V354H204V314Z" fill="#F8FAFC"/>
+  <path d="M224 314V354M256 314V354M288 314V354" stroke="#0B0F14" stroke-width="8"/>
+  <rect x="120" y="364" width="272" height="72" rx="12" fill="#111827" stroke="#F8FAFC" stroke-opacity="0.42" stroke-width="3"/>
+  <rect x="145" y="388" width="28" height="16" fill="#22C55E"/>
+  <rect x="188" y="388" width="28" height="16" fill="#8B5CF6"/>
+  <rect x="231" y="388" width="28" height="16" fill="#F59E0B"/>
+  <rect x="274" y="388" width="28" height="16" fill="#EF4444"/>
+  <rect x="317" y="388" width="50" height="16" fill="#F8FAFC"/>
+  <path d="M82 152H34V114H126" stroke="#22C55E" stroke-width="12" stroke-linecap="square"/>
+  <path d="M430 354H478V392H386" stroke="#8B5CF6" stroke-width="12" stroke-linecap="square"/>
+  <path d="M72 454H184" stroke="#EF4444" stroke-width="8"/>
+  <path d="M322 54H434" stroke="#F59E0B" stroke-width="8"/>
+</svg>
+
