@@ -1,0 +1,310 @@
+﻿<svg width="1400" height="1120" viewBox="0 0 1400 1120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Esoteric Suite 50 language periodic table</title>
+  <desc id="desc">A cyberpunk periodic table of 50 esoteric languages represented in the repository.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B0F14"/><stop offset="0.5" stop-color="#111827"/><stop offset="1" stop-color="#0B0F14"/></linearGradient><filter id="glow"><feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#22C55E" flood-opacity="0.22"/></filter><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#F8FAFC" stroke-opacity="0.04"/></pattern></defs>
+  <rect width="1400" height="1120" rx="28" fill="url(#bg)"/><rect width="1400" height="1120" rx="28" fill="url(#grid)"/><rect x="1" y="1" width="1398" height="1118" rx="27" stroke="#22C55E" stroke-opacity="0.28" stroke-width="2"/>
+  <text x="64" y="72" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="44" font-weight="800">Periodic Table of Cursed Languages</text>
+  <text x="66" y="108" fill="#22C55E" font-family="JetBrains Mono, Consolas, monospace" font-size="20">50/50 requested esolangs represented without duplicating existing modules</text>
+  <g transform='translate(64 150)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#EF4444' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>01</text>
+    <text x='14' y='58' fill='#EF4444' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Mal</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Malbolge</text>
+  </g>
+  <g transform='translate(326 150)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#8B5CF6' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>02</text>
+    <text x='14' y='58' fill='#8B5CF6' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>INT</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>INTERCAL</text>
+  </g>
+  <g transform='translate(588 150)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#22C55E' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>03</text>
+    <text x='14' y='58' fill='#22C55E' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>BF</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Brainfuck</text>
+  </g>
+  <g transform='translate(850 150)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#F59E0B' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>04</text>
+    <text x='14' y='58' fill='#F59E0B' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>WS</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Whitespace</text>
+  </g>
+  <g transform='translate(1112 150)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#EF4444' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>05</text>
+    <text x='14' y='58' fill='#EF4444' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Piet</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Piet</text>
+  </g>
+  <g transform='translate(64 252)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#8B5CF6' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>06</text>
+    <text x='14' y='58' fill='#8B5CF6' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>&gt;&lt;</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Befunge</text>
+  </g>
+  <g transform='translate(326 252)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#22C55E' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>07</text>
+    <text x='14' y='58' fill='#22C55E' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>LOL</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>LOLCODE</text>
+  </g>
+  <g transform='translate(588 252)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#F59E0B' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>08</text>
+    <text x='14' y='58' fill='#F59E0B' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>SPL</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Shakespeare</text>
+  </g>
+  <g transform='translate(850 252)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#EF4444' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>09</text>
+    <text x='14' y='58' fill='#EF4444' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Chef</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Chef</text>
+  </g>
+  <g transform='translate(1112 252)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#8B5CF6' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>10</text>
+    <text x='14' y='58' fill='#8B5CF6' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>AC</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>ArnoldC</text>
+  </g>
+  <g transform='translate(64 354)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#22C55E' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>11</text>
+    <text x='14' y='58' fill='#22C55E' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Ook</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Ook!</text>
+  </g>
+  <g transform='translate(326 354)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#F59E0B' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>12</text>
+    <text x='14' y='58' fill='#F59E0B' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>MOO</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Cow</text>
+  </g>
+  <g transform='translate(588 354)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#EF4444' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>13</text>
+    <text x='14' y='58' fill='#EF4444' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Chk</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Chicken</text>
+  </g>
+  <g transform='translate(850 354)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#8B5CF6' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>14</text>
+    <text x='14' y='58' fill='#8B5CF6' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Vel</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Velato</text>
+  </g>
+  <g transform='translate(1112 354)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#22C55E' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>15</text>
+    <text x='14' y='58' fill='#22C55E' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Bt</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Beatnik</text>
+  </g>
+  <g transform='translate(64 456)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#F59E0B' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>16</text>
+    <text x='14' y='58' fill='#F59E0B' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>BQN</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>BQN</text>
+  </g>
+  <g transform='translate(326 456)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#EF4444' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>17</text>
+    <text x='14' y='58' fill='#EF4444' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>GS</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>GolfScript</text>
+  </g>
+  <g transform='translate(588 456)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#8B5CF6' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>18</text>
+    <text x='14' y='58' fill='#8B5CF6' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Jly</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Jelly</text>
+  </g>
+  <g transform='translate(850 456)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#22C55E' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>19</text>
+    <text x='14' y='58' fill='#22C55E' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>05</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>05AB1E</text>
+  </g>
+  <g transform='translate(1112 456)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#F59E0B' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>20</text>
+    <text x='14' y='58' fill='#F59E0B' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Pyth</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Pyth</text>
+  </g>
+  <g transform='translate(64 558)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#EF4444' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>21</text>
+    <text x='14' y='58' fill='#EF4444' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Br</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Brachylog</text>
+  </g>
+  <g transform='translate(326 558)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#8B5CF6' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>22</text>
+    <text x='14' y='58' fill='#8B5CF6' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Vyx</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Vyxal</text>
+  </g>
+  <g transform='translate(588 558)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#22C55E' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>23</text>
+    <text x='14' y='58' fill='#22C55E' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>HQ9</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>HQ9+</text>
+  </g>
+  <g transform='translate(850 558)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#F59E0B' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>24</text>
+    <text x='14' y='58' fill='#F59E0B' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Obj</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Glass</text>
+  </g>
+  <g transform='translate(1112 558)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#EF4444' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>25</text>
+    <text x='14' y='58' fill='#EF4444' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>F</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>FALSE</text>
+  </g>
+  <g transform='translate(64 660)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#8B5CF6' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>26</text>
+    <text x='14' y='58' fill='#8B5CF6' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Un</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Unlambda</text>
+  </g>
+  <g transform='translate(326 660)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#22C55E' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>27</text>
+    <text x='14' y='58' fill='#22C55E' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>LK</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Lazy K</text>
+  </g>
+  <g transform='translate(588 660)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#F59E0B' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>28</text>
+    <text x='14' y='58' fill='#F59E0B' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>SKI</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>SKI calculus</text>
+  </g>
+  <g transform='translate(850 660)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#EF4444' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>29</text>
+    <text x='14' y='58' fill='#EF4444' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Th</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Thue</text>
+  </g>
+  <g transform='translate(1112 660)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#8B5CF6' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>30</text>
+    <text x='14' y='58' fill='#8B5CF6' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>UL</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Underload</text>
+  </g>
+  <g transform='translate(64 762)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#22C55E' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>31</text>
+    <text x='14' y='58' fill='#22C55E' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>B98</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Befunge-98</text>
+  </g>
+  <g transform='translate(326 762)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#F59E0B' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>32</text>
+    <text x='14' y='58' fill='#F59E0B' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>TT</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Turing Tarpit</text>
+  </g>
+  <g transform='translate(588 762)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#EF4444' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>33</text>
+    <text x='14' y='58' fill='#EF4444' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Taxi</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Taxi</text>
+  </g>
+  <g transform='translate(850 762)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#8B5CF6' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>34</text>
+    <text x='14' y='58' fill='#8B5CF6' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Rock</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Rockstar</text>
+  </g>
+  <g transform='translate(1112 762)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#22C55E' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>35</text>
+    <text x='14' y='58' fill='#22C55E' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>TS</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>TrumpScript</text>
+  </g>
+  <g transform='translate(64 864)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#F59E0B' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>36</text>
+    <text x='14' y='58' fill='#F59E0B' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Emo</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Emojicode</text>
+  </g>
+  <g transform='translate(326 864)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#EF4444' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>37</text>
+    <text x='14' y='58' fill='#EF4444' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>DB</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>DreamBerd</text>
+  </g>
+  <g transform='translate(588 864)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#8B5CF6' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>38</text>
+    <text x='14' y='58' fill='#8B5CF6' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>CWS</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>COWSEL</text>
+  </g>
+  <g transform='translate(850 864)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#22C55E' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>39</text>
+    <text x='14' y='58' fill='#22C55E' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>When</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Whenever</text>
+  </g>
+  <g transform='translate(1112 864)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#F59E0B' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>40</text>
+    <text x='14' y='58' fill='#F59E0B' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>I72</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>INTERCAL-72</text>
+  </g>
+  <g transform='translate(64 966)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#EF4444' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>41</text>
+    <text x='14' y='58' fill='#EF4444' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>BLC</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Binary Lambda</text>
+  </g>
+  <g transform='translate(326 966)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#8B5CF6' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>42</text>
+    <text x='14' y='58' fill='#8B5CF6' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>PATH</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>PATH</text>
+  </g>
+  <g transform='translate(588 966)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#22C55E' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>43</text>
+    <text x='14' y='58' fill='#22C55E' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Fug</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Fugue</text>
+  </g>
+  <g transform='translate(850 966)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#F59E0B' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>44</text>
+    <text x='14' y='58' fill='#F59E0B' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Hex</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Hexagony</text>
+  </g>
+  <g transform='translate(1112 966)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#EF4444' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>45</text>
+    <text x='14' y='58' fill='#EF4444' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Lab</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Labyrinth</text>
+  </g>
+  <g transform='translate(64 1068)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#8B5CF6' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>46</text>
+    <text x='14' y='58' fill='#8B5CF6' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Mbl</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Marbelous</text>
+  </g>
+  <g transform='translate(326 1068)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#22C55E' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>47</text>
+    <text x='14' y='58' fill='#22C55E' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Bfj</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Befunjit</text>
+  </g>
+  <g transform='translate(588 1068)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#F59E0B' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>48</text>
+    <text x='14' y='58' fill='#F59E0B' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Kip</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Kipple</text>
+  </g>
+  <g transform='translate(850 1068)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#EF4444' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>49</text>
+    <text x='14' y='58' fill='#EF4444' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>Mouse</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Mouse</text>
+  </g>
+  <g transform='translate(1112 1068)' filter='url(#glow)'>
+    <rect width='244' height='84' rx='14' fill='#111827' stroke='#8B5CF6' stroke-width='2'/>
+    <text x='14' y='24' fill='#94A3B8' font-family='JetBrains Mono, Consolas, monospace' font-size='13'>50</text>
+    <text x='14' y='58' fill='#8B5CF6' font-family='JetBrains Mono, Consolas, monospace' font-size='30' font-weight='800'>W++</text>
+    <text x='92' y='51' fill='#F8FAFC' font-family='Inter, Segoe UI, Arial, sans-serif' font-size='17' font-weight='700'>Whenever++</text>
+  </g>
+  <text x="64" y="1078" fill="#94A3B8" font-family="JetBrains Mono, Consolas, monospace" font-size="18">Top-level tools remain full apps. Zoo entries are compact source artifacts with module READMEs.</text>
+</svg>
+

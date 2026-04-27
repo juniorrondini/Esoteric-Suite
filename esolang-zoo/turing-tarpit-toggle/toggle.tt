@@ -1,0 +1,3 @@
+﻿state start on 0 -> write 1 move right goto halt
+state start on 1 -> write 0 move right goto halt
+state halt stop

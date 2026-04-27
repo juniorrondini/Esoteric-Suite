@@ -1,0 +1,4 @@
+﻿make budget 5000;
+make tax 850;
+say "Tax due: " + tax;
+America is great.

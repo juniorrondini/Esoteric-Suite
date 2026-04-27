@@ -1,0 +1,3 @@
+﻿const useful = true!
+const useless = also true?
+print("Useful tools written in useless languages")!
