@@ -1,0 +1,23 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. PAYROLL.
+
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       01  HOURS-WORKED        PIC 9(3)V99 VALUE 160.00.
+       01  HOURLY-RATE         PIC 9(3)V99 VALUE  45.00.
+       01  TAX-RATE            PIC 9V99    VALUE   0.18.
+       01  GROSS-PAY           PIC 9(6)V99 VALUE ZERO.
+       01  TAX-DUE             PIC 9(6)V99 VALUE ZERO.
+       01  NET-PAY             PIC 9(6)V99 VALUE ZERO.
+
+       PROCEDURE DIVISION.
+           COMPUTE GROSS-PAY = HOURS-WORKED * HOURLY-RATE
+           COMPUTE TAX-DUE = GROSS-PAY * TAX-RATE
+           COMPUTE NET-PAY = GROSS-PAY - TAX-DUE
+
+           DISPLAY "COBOL PAYROLL"
+           DISPLAY "Gross pay: " GROSS-PAY
+           DISPLAY "Tax due:   " TAX-DUE
+           DISPLAY "Net pay:   " NET-PAY
+           STOP RUN.
+
