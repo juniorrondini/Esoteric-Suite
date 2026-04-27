@@ -62,13 +62,14 @@ The project now covers the full 50-language atrocity list. Languages with recogn
 ### Recognizable Ecosystem Logos
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="Lua" src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white">
-  <img alt="Haskell" src="https://img.shields.io/badge/Haskell-5D4F85?style=for-the-badge&logo=haskell&logoColor=white">
-  <img alt="Nim" src="https://img.shields.io/badge/Nim-FFE953?style=for-the-badge&logo=nim&logoColor=111827">
+  <img src="https://skillicons.dev/icons?i=py,lua,haskell,nim" alt="Python, Lua, Haskell and Nim logos">
+</p>
+
+<p align="center">
   <img alt="Fortran" src="https://img.shields.io/badge/Fortran-734F96?style=for-the-badge&logo=fortran&logoColor=white">
   <img alt="Prolog" src="https://img.shields.io/badge/Prolog-E61B23?style=for-the-badge&logo=prolog&logoColor=white">
   <img alt="COBOL" src="https://img.shields.io/badge/COBOL-052FAD?style=for-the-badge&logo=ibm&logoColor=white">
+  <img alt="GNU toolchains" src="https://img.shields.io/badge/GNU%20toolchains-111827?style=for-the-badge&logo=gnu&logoColor=white">
 </p>
 
 ### Esolang Zoo Badges
@@ -123,20 +124,24 @@ The project now covers the full 50-language atrocity list. Languages with recogn
 
 Because a normal portfolio says "I know Python." This one says "I made payroll in COBOL, a todo app in LOLCODE, a password vault out of whitespace, and then cataloged 50 esolangs without duplicating modules."
 
-## Visual Highlights
+## Visual Showcase
 
-<p align="center">
-  <img src="assets/language-wall.svg" alt="Original language loadout" width="49%">
-  <img src="assets/screenshot-api.svg" alt="Brainfuck API screenshot" width="49%">
-</p>
+The README keeps heavy visuals controlled so GitHub does not crop the page. The full poster is still available as an asset, while the main page uses compact screenshots and stable badge rows.
 
-<details>
-  <summary><strong>Open the legacy periodic-table SVG</strong></summary>
-  <p>This asset is kept for sharing, but the README uses badge rows above because they wrap more reliably on GitHub.</p>
-  <p align="center">
-    <img src="assets/esolang-periodic-table.svg" alt="Periodic table of 50 esoteric languages represented in Esoteric Suite" width="100%">
-  </p>
-</details>
+| Tool Surface | Preview | Why it works |
+|--------------|---------|--------------|
+| Brainfuck API | <img src="assets/screenshot-api.svg" alt="Brainfuck API terminal screenshot" width="260"> | Real route outputs for `/hello`, `/health`, and `/version`. |
+| LOLCODE Todo | <img src="assets/screenshot-todo.svg" alt="LOLCODE Todo terminal screenshot" width="260"> | A usable CLI flow: add, list, done, remove. |
+| Rockstar Tax | <img src="assets/screenshot-tax.svg" alt="Rockstar Tax terminal screenshot" width="260"> | The meme language still returns the expected tax result. |
+
+### Design Assets
+
+| Asset | Purpose |
+|-------|---------|
+| [`assets/banner.svg`](assets/banner.svg) | Main GitHub hero banner. |
+| [`assets/language-wall.svg`](assets/language-wall.svg) | Compact visual wall for the first 15 practical languages. |
+| [`assets/esolang-periodic-table.svg`](assets/esolang-periodic-table.svg) | Full 50-language poster kept as a shareable asset, not embedded inline. |
+| [`assets/logo.svg`](assets/logo.svg) | Dev skull logo with keyboard/glitch styling. |
 
 ## Full Tools
 
