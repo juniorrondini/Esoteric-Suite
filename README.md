@@ -12,7 +12,29 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-22C55E.svg"></a>
   <img alt="Status" src="https://img.shields.io/badge/status-expanding-8B5CF6.svg">
   <img alt="Modules" src="https://img.shields.io/badge/modules-14-F59E0B.svg">
-  <img alt="Languages" src="https://img.shields.io/badge/languages-10%2B%20cursed%20and%20classic-EF4444.svg">
+  <img alt="Languages" src="https://img.shields.io/badge/languages-15%20total-EF4444.svg">
+  <img alt="No dependencies" src="https://img.shields.io/badge/python%20runners-zero%20deps-22C55E.svg">
+</p>
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-111827?logo=python&logoColor=F8FAFC">
+  <img alt="Lua" src="https://img.shields.io/badge/Lua-111827?logo=lua&logoColor=F8FAFC">
+  <img alt="Haskell" src="https://img.shields.io/badge/Haskell-111827?logo=haskell&logoColor=F8FAFC">
+  <img alt="Nim" src="https://img.shields.io/badge/Nim-111827?logo=nim&logoColor=F8FAFC">
+  <img alt="Fortran" src="https://img.shields.io/badge/Fortran-111827?logo=fortran&logoColor=F8FAFC">
+  <img alt="GNU" src="https://img.shields.io/badge/GNU%20toolchains-111827?logo=gnu&logoColor=F8FAFC">
+</p>
+
+<p align="center">
+  <img src="assets/language-wall.svg" alt="Language Loadout: Brainfuck, LOLCODE, Rockstar, Whitespace, Chef, Befunge, ArnoldC, Prolog, COBOL, Fortran, Forth, Lua, Haskell, Nim, Python" width="100%">
+</p>
+
+<p align="center">
+  <a href="#usage"><strong>Run the tools</strong></a>
+  ·
+  <a href="#tools-included"><strong>Explore modules</strong></a>
+  ·
+  <a href="#languages-used"><strong>See the language lineup</strong></a>
 </p>
 
 ## About
@@ -35,12 +57,35 @@ This repository is designed to be:
 
 ## Features
 
-- Portable Python runners for esoteric modules that are annoying to install globally.
-- Real source files in each featured language.
-- Small, inspectable tools with clean command surfaces.
-- Module-level READMEs with local execution notes.
-- Premium GitHub branding, SVG screenshots, and release notes.
-- A monorepo layout that treats meme languages with suspiciously professional respect.
+| Feature | What it means |
+|---------|---------------|
+| Real source files | Every module ships code in the featured language, not just a screenshot of chaos. |
+| Portable runners | Python wrappers make the cursed modules runnable without installing rare interpreters. |
+| Module READMEs | Each tool documents what it does, how to run it, and what runtime is optional. |
+| Visual identity | Banner, logo, favicon, screenshots, and a full language wall are committed as SVG assets. |
+| Viral-friendly structure | The joke is obvious in five seconds, but the repo still behaves like a clean project. |
+
+## Visual Language Index
+
+The ecosystem mixes esolangs, legacy legends, logic programming, functional programming, scripting, and practical wrapper code.
+
+| Mark | Language | Module | Vibe |
+|------|----------|--------|------|
+| `BF` | Brainfuck | `brainfuck-api` | HTTP responses from punctuation soup |
+| `LOL` | LOLCODE | `lolcode-todo` | Productivity, but yelling |
+| `RS` | Rockstar | `rockstar-tax` | Fiscal math with stage presence |
+| `WS` | Whitespace | `whitespace-vault` | Secrets hidden in suspicious formatting |
+| `Chef` | Chef | `chef-recipe-calc` | Recipe math that ships brunch |
+| `><` | Befunge | `befunge-maze` | Two-dimensional maze energy |
+| `AC` | ArnoldC | `arnold-motivator` | Motivational all caps |
+| `PL` | Prolog | `prolog-detective` | Facts, rules, suspects |
+| `COB` | COBOL | `cobol-payroll` | Payroll like it is 1978 and still correct |
+| `F90` | Fortran | `fortran-weather` | Weather stats with scientific posture |
+| `STK` | Forth | `forth-stack-game` | Stack math pretending to be a game |
+| `Lua` | Lua | `lua-rpg-engine` | Tiny RPG combat loop |
+| `Hs` | Haskell | `haskell-budget` | Budgeting with pure-ish restraint |
+| `Nim` | Nim | `nim-fastgrep` | A compact grep-like utility |
+| `Py` | Python | multiple wrappers | Keeps the cursed parts executable |
 
 ## Tools Included
 
@@ -318,4 +363,3 @@ Good contributions include:
 ## License
 
 MIT. Use it, remix it, make the useless useful.
-

@@ -1,0 +1,121 @@
+<svg width="1400" height="820" viewBox="0 0 1400 820" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Esoteric Suite language wall</title>
+  <desc id="desc">A visual grid of all languages used in Esoteric Suite.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0F14"/>
+      <stop offset="0.52" stop-color="#111827"/>
+      <stop offset="1" stop-color="#0B0F14"/>
+    </linearGradient>
+    <filter id="softGlow">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#22C55E" flood-opacity="0.22"/>
+    </filter>
+    <pattern id="scanlines" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 7H8" stroke="#F8FAFC" stroke-opacity="0.035"/>
+    </pattern>
+  </defs>
+  <rect width="1400" height="820" rx="26" fill="url(#bg)"/>
+  <rect width="1400" height="820" rx="26" fill="url(#scanlines)"/>
+  <rect x="1" y="1" width="1398" height="818" rx="25" stroke="#22C55E" stroke-opacity="0.28" stroke-width="2"/>
+
+  <text x="64" y="86" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="48" font-weight="800">Language Loadout</text>
+  <text x="66" y="126" fill="#22C55E" font-family="JetBrains Mono, Consolas, monospace" font-size="22">14 modules. 15 languages. One suspiciously useful toolkit.</text>
+
+  <g font-family="JetBrains Mono, Consolas, monospace" filter="url(#softGlow)">
+    <g transform="translate(64 176)">
+      <rect width="232" height="150" rx="16" fill="#111827" stroke="#22C55E" stroke-width="2"/>
+      <text x="24" y="62" fill="#22C55E" font-size="46" font-weight="800">BF</text>
+      <text x="24" y="103" fill="#F8FAFC" font-size="24" font-weight="700">Brainfuck</text>
+      <text x="24" y="130" fill="#94A3B8" font-size="16">API responses</text>
+    </g>
+    <g transform="translate(324 176)">
+      <rect width="232" height="150" rx="16" fill="#111827" stroke="#8B5CF6" stroke-width="2"/>
+      <text x="24" y="62" fill="#8B5CF6" font-size="40" font-weight="800">LOL</text>
+      <text x="24" y="103" fill="#F8FAFC" font-size="24" font-weight="700">LOLCODE</text>
+      <text x="24" y="130" fill="#94A3B8" font-size="16">Todo CLI</text>
+    </g>
+    <g transform="translate(584 176)">
+      <rect width="232" height="150" rx="16" fill="#111827" stroke="#F59E0B" stroke-width="2"/>
+      <text x="24" y="62" fill="#F59E0B" font-size="44" font-weight="800">RS</text>
+      <text x="24" y="103" fill="#F8FAFC" font-size="24" font-weight="700">Rockstar</text>
+      <text x="24" y="130" fill="#94A3B8" font-size="16">Tax calculator</text>
+    </g>
+    <g transform="translate(844 176)">
+      <rect width="232" height="150" rx="16" fill="#111827" stroke="#EF4444" stroke-width="2"/>
+      <text x="24" y="62" fill="#EF4444" font-size="44" font-weight="800">WS</text>
+      <text x="24" y="103" fill="#F8FAFC" font-size="24" font-weight="700">Whitespace</text>
+      <text x="24" y="130" fill="#94A3B8" font-size="16">Password vault</text>
+    </g>
+    <g transform="translate(1104 176)">
+      <rect width="232" height="150" rx="16" fill="#111827" stroke="#22C55E" stroke-width="2"/>
+      <text x="24" y="62" fill="#22C55E" font-size="38" font-weight="800">Chef</text>
+      <text x="24" y="103" fill="#F8FAFC" font-size="24" font-weight="700">Chef</text>
+      <text x="24" y="130" fill="#94A3B8" font-size="16">Recipe calc</text>
+    </g>
+
+    <g transform="translate(64 366)">
+      <rect width="232" height="150" rx="16" fill="#111827" stroke="#8B5CF6" stroke-width="2"/>
+      <text x="24" y="62" fill="#8B5CF6" font-size="42" font-weight="800">&gt;&lt;</text>
+      <text x="24" y="103" fill="#F8FAFC" font-size="24" font-weight="700">Befunge</text>
+      <text x="24" y="130" fill="#94A3B8" font-size="16">Maze demo</text>
+    </g>
+    <g transform="translate(324 366)">
+      <rect width="232" height="150" rx="16" fill="#111827" stroke="#F59E0B" stroke-width="2"/>
+      <text x="24" y="62" fill="#F59E0B" font-size="44" font-weight="800">AC</text>
+      <text x="24" y="103" fill="#F8FAFC" font-size="24" font-weight="700">ArnoldC</text>
+      <text x="24" y="130" fill="#94A3B8" font-size="16">Motivator</text>
+    </g>
+    <g transform="translate(584 366)">
+      <rect width="232" height="150" rx="16" fill="#111827" stroke="#EF4444" stroke-width="2"/>
+      <text x="24" y="62" fill="#EF4444" font-size="44" font-weight="800">PL</text>
+      <text x="24" y="103" fill="#F8FAFC" font-size="24" font-weight="700">Prolog</text>
+      <text x="24" y="130" fill="#94A3B8" font-size="16">Detective logic</text>
+    </g>
+    <g transform="translate(844 366)">
+      <rect width="232" height="150" rx="16" fill="#111827" stroke="#22C55E" stroke-width="2"/>
+      <text x="24" y="62" fill="#22C55E" font-size="38" font-weight="800">COB</text>
+      <text x="24" y="103" fill="#F8FAFC" font-size="24" font-weight="700">COBOL</text>
+      <text x="24" y="130" fill="#94A3B8" font-size="16">Payroll</text>
+    </g>
+    <g transform="translate(1104 366)">
+      <rect width="232" height="150" rx="16" fill="#111827" stroke="#8B5CF6" stroke-width="2"/>
+      <text x="24" y="62" fill="#8B5CF6" font-size="42" font-weight="800">F90</text>
+      <text x="24" y="103" fill="#F8FAFC" font-size="24" font-weight="700">Fortran</text>
+      <text x="24" y="130" fill="#94A3B8" font-size="16">Weather stats</text>
+    </g>
+
+    <g transform="translate(64 556)">
+      <rect width="232" height="150" rx="16" fill="#111827" stroke="#F59E0B" stroke-width="2"/>
+      <text x="24" y="62" fill="#F59E0B" font-size="40" font-weight="800">STK</text>
+      <text x="24" y="103" fill="#F8FAFC" font-size="24" font-weight="700">Forth</text>
+      <text x="24" y="130" fill="#94A3B8" font-size="16">Stack game</text>
+    </g>
+    <g transform="translate(324 556)">
+      <rect width="232" height="150" rx="16" fill="#111827" stroke="#EF4444" stroke-width="2"/>
+      <text x="24" y="62" fill="#EF4444" font-size="42" font-weight="800">Lua</text>
+      <text x="24" y="103" fill="#F8FAFC" font-size="24" font-weight="700">Lua</text>
+      <text x="24" y="130" fill="#94A3B8" font-size="16">RPG engine</text>
+    </g>
+    <g transform="translate(584 556)">
+      <rect width="232" height="150" rx="16" fill="#111827" stroke="#22C55E" stroke-width="2"/>
+      <text x="24" y="62" fill="#22C55E" font-size="44" font-weight="800">Hs</text>
+      <text x="24" y="103" fill="#F8FAFC" font-size="24" font-weight="700">Haskell</text>
+      <text x="24" y="130" fill="#94A3B8" font-size="16">Budget math</text>
+    </g>
+    <g transform="translate(844 556)">
+      <rect width="232" height="150" rx="16" fill="#111827" stroke="#8B5CF6" stroke-width="2"/>
+      <text x="24" y="62" fill="#8B5CF6" font-size="42" font-weight="800">Nim</text>
+      <text x="24" y="103" fill="#F8FAFC" font-size="24" font-weight="700">Nim</text>
+      <text x="24" y="130" fill="#94A3B8" font-size="16">Fastgrep</text>
+    </g>
+    <g transform="translate(1104 556)">
+      <rect width="232" height="150" rx="16" fill="#111827" stroke="#F59E0B" stroke-width="2"/>
+      <text x="24" y="62" fill="#F59E0B" font-size="38" font-weight="800">Py</text>
+      <text x="24" y="103" fill="#F8FAFC" font-size="24" font-weight="700">Python</text>
+      <text x="24" y="130" fill="#94A3B8" font-size="16">Wrappers</text>
+    </g>
+  </g>
+
+  <text x="64" y="770" fill="#94A3B8" font-family="JetBrains Mono, Consolas, monospace" font-size="18">Custom marks for esolangs, real source files for every module, portable runners where useful.</text>
+</svg>
+
