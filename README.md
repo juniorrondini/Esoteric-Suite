@@ -17,9 +17,24 @@
 </p>
 
 <p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,lua,haskell,nim,fortran&theme=dark" alt="Python, JavaScript, Lua, Haskell, Nim and Fortran icons">
+</p>
+
+<p align="center">
+  <img alt="Prolog" src="https://img.shields.io/badge/Prolog-E61B23?style=for-the-badge&logo=prolog&logoColor=white">
+  <img alt="COBOL" src="https://img.shields.io/badge/COBOL-052FAD?style=for-the-badge&logo=ibm&logoColor=white">
+  <img alt="Brainfuck" src="https://img.shields.io/badge/Brainfuck-22C55E?style=for-the-badge">
+  <img alt="Whitespace" src="https://img.shields.io/badge/Whitespace-F59E0B?style=for-the-badge">
+  <img alt="Befunge" src="https://img.shields.io/badge/Befunge-8B5CF6?style=for-the-badge">
+  <img alt="LOLCODE" src="https://img.shields.io/badge/LOLCODE-EF4444?style=for-the-badge">
+</p>
+
+<p align="center">
   <a href="#quick-start"><strong>Quick Start</strong></a>
   &middot;
   <a href="#featured-tools"><strong>Featured Tools</strong></a>
+  &middot;
+  <a href="#language-wall"><strong>Language Wall</strong></a>
   &middot;
   <a href="#language-index"><strong>Language Index</strong></a>
   &middot;
@@ -42,6 +57,91 @@ The joke is the language choice. The engineering is not a joke.
 | Viral landing page | The root README is the public showcase and source of truth. |
 | Deep links | `esolang-zoo/README.md` is the catalog; per-module READMEs are link targets for individual languages. |
 | Animated identity | A real raster gear-logo GIF anchors the project instead of a plain SVG placeholder. |
+
+## Language Wall
+
+The README keeps the visual wall up front for GitHub browsing. Real ecosystems use Skill Icons where they exist; esolangs without official logos use compact Shields badges so the project still reads like a polished language museum instead of a plain checklist.
+
+### Core Runtime Icons
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,lua,haskell,nim,fortran&theme=dark" alt="Core runtime language icons">
+</p>
+
+### Full Tool Languages
+
+<p align="center">
+  <img alt="Brainfuck" src="https://img.shields.io/badge/BF-Brainfuck-22C55E?style=for-the-badge">
+  <img alt="Whitespace" src="https://img.shields.io/badge/WS-Whitespace-F59E0B?style=for-the-badge">
+  <img alt="Befunge" src="https://img.shields.io/badge/%3E%3C-Befunge-8B5CF6?style=for-the-badge">
+  <img alt="LOLCODE" src="https://img.shields.io/badge/LOL-LOLCODE-22C55E?style=for-the-badge">
+  <img alt="Chef" src="https://img.shields.io/badge/Chef-Recipe%20Code-EF4444?style=for-the-badge">
+  <img alt="ArnoldC" src="https://img.shields.io/badge/AC-ArnoldC-8B5CF6?style=for-the-badge">
+  <img alt="Rockstar" src="https://img.shields.io/badge/RS-Rockstar-F59E0B?style=for-the-badge">
+</p>
+
+### Classic Zoo Badges
+
+<p align="center">
+  <img alt="Malbolge" src="https://img.shields.io/badge/01-Malbolge-EF4444?style=flat-square">
+  <img alt="INTERCAL" src="https://img.shields.io/badge/02-INTERCAL-8B5CF6?style=flat-square">
+  <img alt="Piet" src="https://img.shields.io/badge/05-Piet-F59E0B?style=flat-square">
+  <img alt="Shakespeare" src="https://img.shields.io/badge/08-Shakespeare-22C55E?style=flat-square">
+  <img alt="Ook!" src="https://img.shields.io/badge/11-Ook!-EF4444?style=flat-square">
+  <img alt="Cow" src="https://img.shields.io/badge/12-Cow-8B5CF6?style=flat-square">
+  <img alt="Chicken" src="https://img.shields.io/badge/13-Chicken-F59E0B?style=flat-square">
+  <img alt="Velato" src="https://img.shields.io/badge/14-Velato-22C55E?style=flat-square">
+  <img alt="Beatnik" src="https://img.shields.io/badge/15-Beatnik-EF4444?style=flat-square">
+  <img alt="BQN" src="https://img.shields.io/badge/16-BQN-8B5CF6?style=flat-square">
+  <img alt="GolfScript" src="https://img.shields.io/badge/17-GolfScript-F59E0B?style=flat-square">
+  <img alt="Jelly" src="https://img.shields.io/badge/18-Jelly-22C55E?style=flat-square">
+  <img alt="05AB1E" src="https://img.shields.io/badge/19-05AB1E-EF4444?style=flat-square">
+  <img alt="Pyth" src="https://img.shields.io/badge/20-Pyth-8B5CF6?style=flat-square">
+  <img alt="Brachylog" src="https://img.shields.io/badge/21-Brachylog-F59E0B?style=flat-square">
+  <img alt="Vyxal" src="https://img.shields.io/badge/22-Vyxal-22C55E?style=flat-square">
+  <img alt="HQ9+" src="https://img.shields.io/badge/23-HQ9%2B-EF4444?style=flat-square">
+  <img alt="Glass" src="https://img.shields.io/badge/24-Glass-8B5CF6?style=flat-square">
+  <img alt="FALSE" src="https://img.shields.io/badge/25-FALSE-F59E0B?style=flat-square">
+  <img alt="Unlambda" src="https://img.shields.io/badge/26-Unlambda-22C55E?style=flat-square">
+  <img alt="Lazy K" src="https://img.shields.io/badge/27-Lazy%20K-EF4444?style=flat-square">
+  <img alt="SKI" src="https://img.shields.io/badge/28-SKI-8B5CF6?style=flat-square">
+  <img alt="Thue" src="https://img.shields.io/badge/29-Thue-F59E0B?style=flat-square">
+  <img alt="Underload" src="https://img.shields.io/badge/30-Underload-22C55E?style=flat-square">
+  <img alt="Befunge-98" src="https://img.shields.io/badge/31-Befunge--98-EF4444?style=flat-square">
+  <img alt="Taxi" src="https://img.shields.io/badge/33-Taxi-F59E0B?style=flat-square">
+  <img alt="TrumpScript" src="https://img.shields.io/badge/35-TrumpScript-22C55E?style=flat-square">
+  <img alt="Emojicode" src="https://img.shields.io/badge/36-Emojicode-EF4444?style=flat-square">
+  <img alt="DreamBerd" src="https://img.shields.io/badge/37-DreamBerd-8B5CF6?style=flat-square">
+  <img alt="Whenever" src="https://img.shields.io/badge/39-Whenever-22C55E?style=flat-square">
+  <img alt="PATH" src="https://img.shields.io/badge/42-PATH-F59E0B?style=flat-square">
+  <img alt="Hexagony" src="https://img.shields.io/badge/44-Hexagony-EF4444?style=flat-square">
+  <img alt="Labyrinth" src="https://img.shields.io/badge/45-Labyrinth-8B5CF6?style=flat-square">
+  <img alt="Marbelous" src="https://img.shields.io/badge/46-Marbelous-F59E0B?style=flat-square">
+</p>
+
+### Expansion Highlights
+
+<p align="center">
+  <img alt="JSFuck" src="https://img.shields.io/badge/051-JSFuck-EF4444?style=flat-square">
+  <img alt="JS-NoAlnum" src="https://img.shields.io/badge/052-JS--NoAlnum-8B5CF6?style=flat-square">
+  <img alt="Brain-Flak" src="https://img.shields.io/badge/054-Brain--Flak-F59E0B?style=flat-square">
+  <img alt="Brainloller" src="https://img.shields.io/badge/057-Brainloller-22C55E?style=flat-square">
+  <img alt="Retina" src="https://img.shields.io/badge/068-Retina-EF4444?style=flat-square">
+  <img alt="FRACTRAN" src="https://img.shields.io/badge/076-FRACTRAN-8B5CF6?style=flat-square">
+  <img alt="Subleq" src="https://img.shields.io/badge/079-Subleq-F59E0B?style=flat-square">
+  <img alt="Rule 110" src="https://img.shields.io/badge/082-Rule%20110-22C55E?style=flat-square">
+  <img alt="SNUSP" src="https://img.shields.io/badge/091-SNUSP-EF4444?style=flat-square">
+  <img alt="Funge-98" src="https://img.shields.io/badge/099-Funge--98-8B5CF6?style=flat-square">
+  <img alt="Iota" src="https://img.shields.io/badge/104-Iota-F59E0B?style=flat-square">
+  <img alt="Deadfish" src="https://img.shields.io/badge/119-Deadfish-22C55E?style=flat-square">
+  <img alt="Fish" src="https://img.shields.io/badge/122-Fish-EF4444?style=flat-square">
+  <img alt="CJam" src="https://img.shields.io/badge/137-CJam-8B5CF6?style=flat-square">
+  <img alt="Charcoal" src="https://img.shields.io/badge/138-Charcoal-F59E0B?style=flat-square">
+  <img alt="Japt" src="https://img.shields.io/badge/142-Japt-22C55E?style=flat-square">
+  <img alt="Husk" src="https://img.shields.io/badge/143-Husk-EF4444?style=flat-square">
+  <img alt="MATL" src="https://img.shields.io/badge/146-MATL-8B5CF6?style=flat-square">
+  <img alt="Add++" src="https://img.shields.io/badge/149-Add%2B%2B-F59E0B?style=flat-square">
+</p>
 
 ## Repo Structure Policy
 
