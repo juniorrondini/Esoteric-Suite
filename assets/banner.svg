@@ -1,51 +1,107 @@
-<svg width="1400" height="420" viewBox="0 0 1400 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<svg width="1400" height="520" viewBox="0 0 1400 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Esoteric Suite</title>
-  <desc id="desc">50 esoteric languages represented.</desc>
+  <desc id="desc">Useful tools written in the most useless languages possible. Fifty esoteric languages represented.</desc>
   <defs>
-    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B0F14"/>
-      <stop offset="0.55" stop-color="#111827"/>
+      <stop offset="0.5" stop-color="#111827"/>
       <stop offset="1" stop-color="#0B0F14"/>
     </linearGradient>
-    <filter id="glitch">
-      <feDropShadow dx="-3" dy="0" stdDeviation="0" flood-color="#22C55E" flood-opacity="0.65"/>
-      <feDropShadow dx="3" dy="0" stdDeviation="0" flood-color="#8B5CF6" flood-opacity="0.65"/>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22C55E" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#22C55E" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#8B5CF6" stop-opacity="0.85"/>
+      <stop offset="0.75" stop-color="#F59E0B" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#EF4444" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000000" flood-opacity="0.42"/>
     </filter>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" stroke="#F8FAFC" stroke-opacity="0.05" stroke-width="1"/>
+    <filter id="softGlow">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#22C55E" flood-opacity="0.22"/>
+    </filter>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" stroke="#F8FAFC" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <pattern id="scan" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 7H8" stroke="#F8FAFC" stroke-opacity="0.035"/>
     </pattern>
   </defs>
-  <rect width="1400" height="420" fill="url(#scan)"/>
-  <rect width="1400" height="420" fill="url(#grid)"/>
-  <path d="M0 82H1400" stroke="#22C55E" stroke-opacity="0.25"/>
-  <path d="M0 338H1400" stroke="#8B5CF6" stroke-opacity="0.22"/>
-  <g transform="translate(90 82)">
-    <rect x="0" y="0" width="250" height="250" rx="18" fill="#0B0F14" stroke="#22C55E" stroke-width="3"/>
-    <rect x="32" y="172" width="186" height="48" rx="8" fill="#111827" stroke="#F8FAFC" stroke-opacity="0.35"/>
-    <rect x="51" y="189" width="24" height="12" fill="#22C55E"/>
-    <rect x="84" y="189" width="24" height="12" fill="#8B5CF6"/>
-    <rect x="117" y="189" width="24" height="12" fill="#F59E0B"/>
-    <rect x="150" y="189" width="24" height="12" fill="#EF4444"/>
-    <rect x="183" y="189" width="16" height="12" fill="#F8FAFC"/>
-    <path d="M82 86C82 50 108 31 126 31C144 31 170 50 170 86V113C170 137 151 154 126 154C101 154 82 137 82 113V86Z" fill="#F8FAFC"/>
-    <circle cx="109" cy="93" r="13" fill="#0B0F14"/>
-    <circle cx="143" cy="93" r="13" fill="#0B0F14"/>
-    <path d="M126 105L116 127H136L126 105Z" fill="#0B0F14"/>
-    <path d="M103 145H149V160H103V145Z" fill="#F8FAFC"/>
-    <path d="M112 145V160M126 145V160M140 145V160" stroke="#0B0F14" stroke-width="3"/>
-    <path d="M55 56H22V35H75" stroke="#22C55E" stroke-width="7" stroke-linecap="square"/>
-    <path d="M195 195H228V216H175" stroke="#8B5CF6" stroke-width="7" stroke-linecap="square"/>
-    <path d="M41 233H105" stroke="#EF4444" stroke-width="6"/>
-    <path d="M154 18H214" stroke="#F59E0B" stroke-width="6"/>
+
+  <rect width="1400" height="520" fill="url(#bg)"/>
+  <rect width="1400" height="520" fill="url(#grid)"/>
+  <rect width="1400" height="520" fill="url(#scan)"/>
+  <path d="M70 84H1330" stroke="url(#line)" stroke-width="2"/>
+  <path d="M70 438H1330" stroke="url(#line)" stroke-width="2"/>
+
+  <g transform="translate(86 82)">
+    <rect x="0" y="0" width="126" height="34" rx="17" fill="#111827" stroke="#22C55E" stroke-opacity="0.55"/>
+    <circle cx="20" cy="17" r="5" fill="#22C55E"/>
+    <text x="35" y="22" fill="#F8FAFC" font-family="JetBrains Mono, Consolas, monospace" font-size="14" font-weight="700">OPEN SOURCE</text>
   </g>
-  <g filter="url(#glitch)">
-    <text x="390" y="174" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="0">Esoteric Suite</text>
-    <text x="394" y="232" fill="#22C55E" font-family="JetBrains Mono, Consolas, monospace" font-size="28" font-weight="600">50 esoteric languages represented</text>
+
+  <g transform="translate(86 142)">
+    <text x="0" y="0" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="78" font-weight="850">Esoteric Suite</text>
+    <text x="3" y="52" fill="#22C55E" font-family="JetBrains Mono, Consolas, monospace" font-size="25" font-weight="700">Useful tools written in the most useless languages possible.</text>
+    <text x="3" y="91" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21">A polished toolkit and language museum for absurd, hostile, invisible, musical, and code-golf languages.</text>
   </g>
-  <g font-family="JetBrains Mono, Consolas, monospace" font-size="20">
-    <text x="398" y="304" fill="#F59E0B">$ curl /hello</text>
-    <text x="398" y="336" fill="#F8FAFC">Hello from Brainfuck API</text>
-    <text x="780" y="304" fill="#8B5CF6">todo add "Learn Brainfuck"</text>
-    <text x="780" y="336" fill="#22C55E">Added successfully</text>
+
+  <g transform="translate(90 282)" filter="url(#shadow)">
+    <rect x="0" y="0" width="176" height="84" rx="12" fill="#111827" stroke="#22C55E" stroke-opacity="0.55"/>
+    <text x="18" y="34" fill="#22C55E" font-family="JetBrains Mono, Consolas, monospace" font-size="30" font-weight="850">50/50</text>
+    <text x="18" y="62" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">esolang coverage</text>
+
+    <rect x="194" y="0" width="176" height="84" rx="12" fill="#111827" stroke="#8B5CF6" stroke-opacity="0.55"/>
+    <text x="212" y="34" fill="#8B5CF6" font-family="JetBrains Mono, Consolas, monospace" font-size="30" font-weight="850">14</text>
+    <text x="212" y="62" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">real tools</text>
+
+    <rect x="388" y="0" width="176" height="84" rx="12" fill="#111827" stroke="#F59E0B" stroke-opacity="0.55"/>
+    <text x="406" y="34" fill="#F59E0B" font-family="JetBrains Mono, Consolas, monospace" font-size="30" font-weight="850">43</text>
+    <text x="406" y="62" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">zoo artifacts</text>
+
+    <rect x="582" y="0" width="176" height="84" rx="12" fill="#111827" stroke="#EF4444" stroke-opacity="0.55"/>
+    <text x="600" y="34" fill="#EF4444" font-family="JetBrains Mono, Consolas, monospace" font-size="30" font-weight="850">0</text>
+    <text x="600" y="62" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">runner deps</text>
+  </g>
+
+  <g transform="translate(90 392)" font-family="JetBrains Mono, Consolas, monospace" font-size="15" font-weight="700">
+    <rect x="0" y="0" width="68" height="30" rx="7" fill="#0B0F14" stroke="#22C55E"/><text x="14" y="20" fill="#22C55E">BF</text>
+    <rect x="80" y="0" width="82" height="30" rx="7" fill="#0B0F14" stroke="#8B5CF6"/><text x="94" y="20" fill="#8B5CF6">LOL</text>
+    <rect x="174" y="0" width="76" height="30" rx="7" fill="#0B0F14" stroke="#F59E0B"/><text x="188" y="20" fill="#F59E0B">Rock</text>
+    <rect x="262" y="0" width="72" height="30" rx="7" fill="#0B0F14" stroke="#EF4444"/><text x="276" y="20" fill="#EF4444">WS</text>
+    <rect x="346" y="0" width="82" height="30" rx="7" fill="#0B0F14" stroke="#22C55E"/><text x="360" y="20" fill="#22C55E">Chef</text>
+    <rect x="440" y="0" width="98" height="30" rx="7" fill="#0B0F14" stroke="#8B5CF6"/><text x="454" y="20" fill="#8B5CF6">Befunge</text>
+    <rect x="550" y="0" width="92" height="30" rx="7" fill="#0B0F14" stroke="#F59E0B"/><text x="564" y="20" fill="#F59E0B">COBOL</text>
+    <rect x="654" y="0" width="96" height="30" rx="7" fill="#0B0F14" stroke="#EF4444"/><text x="668" y="20" fill="#EF4444">+43</text>
+  </g>
+
+  <g transform="translate(860 92)" filter="url(#shadow)">
+    <rect x="0" y="0" width="420" height="284" rx="18" fill="#0B0F14" stroke="#F59E0B" stroke-opacity="0.6"/>
+    <rect x="0" y="0" width="420" height="44" rx="18" fill="#111827"/>
+    <circle cx="25" cy="22" r="6" fill="#EF4444"/>
+    <circle cx="47" cy="22" r="6" fill="#F59E0B"/>
+    <circle cx="69" cy="22" r="6" fill="#22C55E"/>
+    <text x="96" y="27" fill="#94A3B8" font-family="JetBrains Mono, Consolas, monospace" font-size="14">esoteric-suite.sh</text>
+    <text x="26" y="82" fill="#F59E0B" font-family="JetBrains Mono, Consolas, monospace" font-size="18" font-weight="700">$ curl /hello</text>
+    <text x="26" y="112" fill="#F8FAFC" font-family="JetBrains Mono, Consolas, monospace" font-size="18">Hello from Brainfuck API</text>
+    <text x="26" y="160" fill="#8B5CF6" font-family="JetBrains Mono, Consolas, monospace" font-size="18" font-weight="700">$ todo add "Learn Brainfuck"</text>
+    <text x="26" y="190" fill="#F8FAFC" font-family="JetBrains Mono, Consolas, monospace" font-size="18">Added successfully</text>
+    <text x="26" y="238" fill="#22C55E" font-family="JetBrains Mono, Consolas, monospace" font-size="18" font-weight="700">$ tax 5000</text>
+    <text x="26" y="266" fill="#F8FAFC" font-family="JetBrains Mono, Consolas, monospace" font-size="18">Tax due: 850</text>
+  </g>
+
+  <g transform="translate(1110 338)" filter="url(#softGlow)">
+    <rect x="-8" y="-8" width="142" height="142" rx="28" fill="#111827" stroke="#22C55E" stroke-width="2"/>
+    <path d="M36 47C36 22 53 10 67 10C81 10 98 22 98 47V68C98 88 84 101 67 101C50 101 36 88 36 68V47Z" fill="#F8FAFC"/>
+    <circle cx="55" cy="61" r="9" fill="#0B0F14"/>
+    <circle cx="79" cy="61" r="9" fill="#0B0F14"/>
+    <path d="M67 70L60 84H74L67 70Z" fill="#0B0F14"/>
+    <path d="M49 98H85V112H49V98Z" fill="#F8FAFC"/>
+    <path d="M58 98V112M67 98V112M76 98V112" stroke="#0B0F14" stroke-width="3"/>
+    <rect x="18" y="112" width="98" height="20" rx="5" fill="#0B0F14" stroke="#F8FAFC" stroke-opacity="0.35"/>
+    <rect x="28" y="119" width="12" height="6" fill="#22C55E"/>
+    <rect x="47" y="119" width="12" height="6" fill="#8B5CF6"/>
+    <rect x="66" y="119" width="12" height="6" fill="#F59E0B"/>
+    <rect x="85" y="119" width="20" height="6" fill="#EF4444"/>
   </g>
 </svg>
