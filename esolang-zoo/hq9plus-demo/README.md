@@ -1,17 +1,19 @@
-﻿# HQ9+: HQ9 Plus Demo
+# HQ9+: Hq9Plus Demo
 
-A demo that uses the language with a built-in Hello World command.
+Built-in Hello World and friends.
 
 ## Files
 
-- $(System.Collections.Hashtable.file) - source artifact for HQ9+
+- `demo.hq9` - source artifact for HQ9+
 
 ## Run
 
-$(System.Collections.Hashtable.run)
+```bash
+# Install a HQ9+ interpreter if one is available, then run demo.hq9 with it.
+```
 
-Many of these languages require niche interpreters. This module still keeps a real source artifact in the repository so the suite can document the language without pretending the host machine has every esolang runtime installed.
+Many of these languages require niche interpreters. This module keeps a real source artifact in the repository so the suite can document the language without pretending every runtime is installed.
 
 ## Why it belongs here
 
-HQ9+ is part of the extended Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.
+HQ9+ is part of the Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.

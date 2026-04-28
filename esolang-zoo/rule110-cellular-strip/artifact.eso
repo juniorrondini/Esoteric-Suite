@@ -1,0 +1,5 @@
+# Rule 110 source artifact
+# Challenge entry: 082
+# Purpose: A Turing-complete cellular automaton strip.
+
+rule110_cellular_strip := "Esoteric Suite"

@@ -1,0 +1,5 @@
+# Wireworld source artifact
+# Challenge entry: 084
+# Purpose: Cellular automata circuits in text form.
+
+wireworld_circuit_spark := "Esoteric Suite"

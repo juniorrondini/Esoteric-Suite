@@ -1,0 +1,5 @@
+# Unefunge source artifact
+# Challenge entry: 098
+# Purpose: The one-dimensional member of the Funge family.
+
+unefunge_line_walk := "Esoteric Suite"

@@ -1,0 +1,5 @@
+# SOGL source artifact
+# Challenge entry: 140
+# Purpose: String and ASCII-oriented golf.
+
+sogl_string_art := "Esoteric Suite"

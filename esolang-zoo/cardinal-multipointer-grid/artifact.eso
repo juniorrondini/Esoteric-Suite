@@ -1,0 +1,5 @@
+# Cardinal source artifact
+# Challenge entry: 116
+# Purpose: A 2D language sketch with multiple instruction pointers.
+
+cardinal_multipointer_grid := "Esoteric Suite"

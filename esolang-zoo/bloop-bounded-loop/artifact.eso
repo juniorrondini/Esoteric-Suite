@@ -1,0 +1,5 @@
+# BlooP source artifact
+# Challenge entry: 074
+# Purpose: A bounded-loop theoretical language artifact.
+
+bloop_bounded_loop := "Esoteric Suite"

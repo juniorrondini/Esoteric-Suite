@@ -1,0 +1,5 @@
+# CJam source artifact
+# Challenge entry: 137
+# Purpose: A stack-based code-golf cousin of GolfScript.
+
+cjam_stack_golf := "Esoteric Suite"

@@ -1,0 +1,5 @@
+# Befreak source artifact
+# Challenge entry: 114
+# Purpose: A weird Befunge-family variation artifact.
+
+befreak_grid_weirdness := "Esoteric Suite"

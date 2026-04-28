@@ -1,0 +1,5 @@
+# Deadfish source artifact
+# Challenge entry: 119
+# Purpose: A tiny accumulator language with four commands.
+
+deadfish_accumulator := "Esoteric Suite"

@@ -1,0 +1,5 @@
+# Brainloller source artifact
+# Challenge entry: 057
+# Purpose: Brainfuck hidden behind colored image directions.
+
+brainloller_color_path := "Esoteric Suite"

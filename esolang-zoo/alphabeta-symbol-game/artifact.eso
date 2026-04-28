@@ -1,0 +1,5 @@
+# AlphaBeta source artifact
+# Challenge entry: 131
+# Purpose: A simple name wrapped around less-simple rules.
+
+alphabeta_symbol_game := "Esoteric Suite"

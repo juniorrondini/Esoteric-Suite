@@ -1,0 +1,5 @@
+# Charcoal source artifact
+# Challenge entry: 138
+# Purpose: Code golf focused on ASCII/text art.
+
+charcoal_ascii_banner := "Esoteric Suite"

@@ -1,0 +1,5 @@
+# Gaia source artifact
+# Challenge entry: 144
+# Purpose: Symbol-heavy golf syntax in a tiny artifact.
+
+gaia_golf_symbols := "Esoteric Suite"

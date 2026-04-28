@@ -1,0 +1,5 @@
+# Omam source artifact
+# Challenge entry: 107
+# Purpose: An obscure minimalist rules artifact.
+
+omam_minimal_rule := "Esoteric Suite"

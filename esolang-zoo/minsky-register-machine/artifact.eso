@@ -1,0 +1,5 @@
+# Minsky Machine source artifact
+# Challenge entry: 081
+# Purpose: Minimal register-machine computation.
+
+minsky_register_machine := "Esoteric Suite"

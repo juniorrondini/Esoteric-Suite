@@ -1,17 +1,19 @@
-﻿# Hexagony: Grid Demo
+# Hexagony: Hexagony Grid Demo
 
-A hex-grid source artifact where control flow has six ways to leave.
+Hexagonal control flow.
 
 ## Files
 
-- $(System.Collections.Hashtable.file) - source artifact for Hexagony
+- `grid.hex` - source artifact for Hexagony
 
 ## Run
 
-$(System.Collections.Hashtable.run)
+```bash
+# Install a Hexagony interpreter if one is available, then run grid.hex with it.
+```
 
-Many of these languages require niche interpreters. This module still keeps a real source artifact in the repository so the suite can document the language without pretending the host machine has every esolang runtime installed.
+Many of these languages require niche interpreters. This module keeps a real source artifact in the repository so the suite can document the language without pretending every runtime is installed.
 
 ## Why it belongs here
 
-Hexagony is part of the extended Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.
+Hexagony is part of the Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.

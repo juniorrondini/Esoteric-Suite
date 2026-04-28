@@ -1,0 +1,5 @@
+# Langton's Ant source artifact
+# Challenge entry: 083
+# Purpose: A tiny ant walk that grows into computation.
+
+langtons_ant_turn_table := "Esoteric Suite"

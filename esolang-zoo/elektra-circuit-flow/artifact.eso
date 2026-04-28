@@ -1,0 +1,5 @@
+# Elektra source artifact
+# Challenge entry: 086
+# Purpose: A 2D circuit-flavored esolang artifact.
+
+elektra_circuit_flow := "Esoteric Suite"

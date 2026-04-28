@@ -1,0 +1,5 @@
+# Bongard-LOGO source artifact
+# Challenge entry: 088
+# Purpose: LOGO-style visual reasoning inspired by Bongard problems.
+
+bongard_logo_shape_test := "Esoteric Suite"

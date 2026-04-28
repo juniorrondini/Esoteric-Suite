@@ -1,0 +1,5 @@
+# Keg source artifact
+# Challenge entry: 064
+# Purpose: A terse stack/code-golf artifact named like a barrel.
+
+keg_stack_tap := "Esoteric Suite"

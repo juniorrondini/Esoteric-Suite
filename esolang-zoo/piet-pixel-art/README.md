@@ -1,17 +1,19 @@
-﻿# Piet: Pixel Art Program
+# Piet: Piet Pixel Art
 
-A Piet-style source image stored as a plain PPM color grid.
+Program as colored image.
 
 ## Files
 
-- $(System.Collections.Hashtable.file) - source artifact for Piet
+- `hello.ppm` - source artifact for Piet
 
 ## Run
 
-$(System.Collections.Hashtable.run)
+```bash
+# Install a Piet interpreter if one is available, then run hello.ppm with it.
+```
 
-Many of these languages require niche interpreters. This module still keeps a real source artifact in the repository so the suite can document the language without pretending the host machine has every esolang runtime installed.
+Many of these languages require niche interpreters. This module keeps a real source artifact in the repository so the suite can document the language without pretending every runtime is installed.
 
 ## Why it belongs here
 
-Piet is part of the extended Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.
+Piet is part of the Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.

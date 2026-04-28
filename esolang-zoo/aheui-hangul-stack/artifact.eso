@@ -1,0 +1,5 @@
+# Aheui source artifact
+# Challenge entry: 087
+# Purpose: A Hangul-based esolang represented with romanized stack notes.
+
+aheui_hangul_stack := "Esoteric Suite"

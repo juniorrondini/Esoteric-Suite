@@ -1,0 +1,5 @@
+# JScrewIt source artifact
+# Challenge entry: 053
+# Purpose: A tuned JSFuck-family encoder artifact.
+
+jscrewit_encoder_note := "Esoteric Suite"

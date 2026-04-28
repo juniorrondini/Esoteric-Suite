@@ -1,0 +1,5 @@
+# Subleq source artifact
+# Challenge entry: 079
+# Purpose: Subtract and branch if less than or equal to zero.
+
+subleq_countdown := "Esoteric Suite"

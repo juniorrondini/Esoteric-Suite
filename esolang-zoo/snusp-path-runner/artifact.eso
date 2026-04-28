@@ -1,0 +1,5 @@
+# SNUSP source artifact
+# Challenge entry: 091
+# Purpose: A 2D Brainfuck-descended path language.
+
+snusp_path_runner := "Esoteric Suite"

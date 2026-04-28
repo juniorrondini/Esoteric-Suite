@@ -1,0 +1,5 @@
+# Brain-Flak source artifact
+# Challenge entry: 054
+# Purpose: Bracket-only stack gymnastics with pain included.
+
+brain_flak_bracket_balance := "Esoteric Suite"

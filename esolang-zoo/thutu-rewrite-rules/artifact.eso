@@ -1,0 +1,5 @@
+# Thutu source artifact
+# Challenge entry: 130
+# Purpose: A substitution/rewrite esolang artifact.
+
+thutu_rewrite_rules := "Esoteric Suite"

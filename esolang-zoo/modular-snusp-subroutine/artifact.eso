@@ -1,0 +1,5 @@
+# Modular SNUSP source artifact
+# Challenge entry: 092
+# Purpose: SNUSP with subroutines and extra routing chaos.
+
+modular_snusp_subroutine := "Esoteric Suite"

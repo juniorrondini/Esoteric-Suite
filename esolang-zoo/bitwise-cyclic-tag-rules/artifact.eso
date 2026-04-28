@@ -1,0 +1,5 @@
+# Bitwise Cyclic Tag source artifact
+# Challenge entry: 127
+# Purpose: Binary cyclic tag computation.
+
+bitwise_cyclic_tag_rules := "Esoteric Suite"

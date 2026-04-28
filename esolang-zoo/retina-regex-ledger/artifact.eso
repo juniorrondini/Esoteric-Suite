@@ -1,0 +1,5 @@
+# Retina source artifact
+# Challenge entry: 068
+# Purpose: Regex replacement as a programming model.
+
+retina_regex_ledger := "Esoteric Suite"

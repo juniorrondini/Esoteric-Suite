@@ -1,0 +1,5 @@
+# JS-NoAlnum source artifact
+# Challenge entry: 052
+# Purpose: JavaScript notation that avoids letters and numbers.
+
+js_noalnum_escape_hatch := "Esoteric Suite"

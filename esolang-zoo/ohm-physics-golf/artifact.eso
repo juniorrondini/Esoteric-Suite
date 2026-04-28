@@ -1,0 +1,5 @@
+# Ohm source artifact
+# Challenge entry: 147
+# Purpose: A compact golf artifact named after physics.
+
+ohm_physics_golf := "Esoteric Suite"

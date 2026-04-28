@@ -1,0 +1,5 @@
+# Emmental source artifact
+# Challenge entry: 111
+# Purpose: Self-modifying code named like cheese.
+
+emmental_self_modifying_cheese := "Esoteric Suite"

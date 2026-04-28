@@ -1,0 +1,5 @@
+# Funge-98 source artifact
+# Challenge entry: 099
+# Purpose: The expanded Funge specification as a compact note.
+
+funge98_spec_card := "Esoteric Suite"

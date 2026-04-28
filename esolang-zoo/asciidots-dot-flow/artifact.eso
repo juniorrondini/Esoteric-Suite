@@ -1,0 +1,5 @@
+# AsciiDots source artifact
+# Challenge entry: 118
+# Purpose: Visual programming with ASCII-style dots and paths.
+
+asciidots_dot_flow := "Esoteric Suite"

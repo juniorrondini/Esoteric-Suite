@@ -1,0 +1,5 @@
+# /// source artifact
+# Challenge entry: 069
+# Purpose: Text substitution stripped down until only slashes remain.
+
+slash_substitution_rules := "Esoteric Suite"

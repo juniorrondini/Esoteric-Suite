@@ -1,0 +1,5 @@
+# Brain-Flueue source artifact
+# Challenge entry: 055
+# Purpose: Brainfuck energy routed through a queue instead of a tape.
+
+brain_flueue_queue_loop := "Esoteric Suite"

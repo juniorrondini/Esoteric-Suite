@@ -1,17 +1,19 @@
-﻿# Befunge-98: Spacewalk
+# Befunge-98: Befunge98 Spacewalk
 
-A Befunge-98 flavored two-dimensional source artifact.
+Befunge with extra chaos.
 
 ## Files
 
-- $(System.Collections.Hashtable.file) - source artifact for Befunge-98
+- `spacewalk.b98` - source artifact for Befunge-98
 
 ## Run
 
-$(System.Collections.Hashtable.run)
+```bash
+# Install a Befunge-98 interpreter if one is available, then run spacewalk.b98 with it.
+```
 
-Many of these languages require niche interpreters. This module still keeps a real source artifact in the repository so the suite can document the language without pretending the host machine has every esolang runtime installed.
+Many of these languages require niche interpreters. This module keeps a real source artifact in the repository so the suite can document the language without pretending every runtime is installed.
 
 ## Why it belongs here
 
-Befunge-98 is part of the extended Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.
+Befunge-98 is part of the Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.

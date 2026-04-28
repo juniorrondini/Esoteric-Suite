@@ -1,17 +1,19 @@
-﻿# Turing Tarpit: Toggle
+# Turing Tarpit: Turing Tarpit Toggle
 
-A deliberately tiny computational model: enough power, too little comfort.
+Too simple to be useful.
 
 ## Files
 
-- $(System.Collections.Hashtable.file) - source artifact for Turing Tarpit
+- `toggle.tt` - source artifact for Turing Tarpit
 
 ## Run
 
-$(System.Collections.Hashtable.run)
+```bash
+# Install a Turing Tarpit interpreter if one is available, then run toggle.tt with it.
+```
 
-Many of these languages require niche interpreters. This module still keeps a real source artifact in the repository so the suite can document the language without pretending the host machine has every esolang runtime installed.
+Many of these languages require niche interpreters. This module keeps a real source artifact in the repository so the suite can document the language without pretending every runtime is installed.
 
 ## Why it belongs here
 
-Turing Tarpit is part of the extended Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.
+Turing Tarpit is part of the Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.

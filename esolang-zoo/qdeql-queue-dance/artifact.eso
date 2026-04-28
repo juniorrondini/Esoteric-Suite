@@ -1,0 +1,5 @@
+# Qdeql source artifact
+# Challenge entry: 110
+# Purpose: A queue-like stack-adjacent oddity.
+
+qdeql_queue_dance := "Esoteric Suite"

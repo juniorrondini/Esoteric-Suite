@@ -1,0 +1,5 @@
+# Pip source artifact
+# Challenge entry: 148
+# Purpose: A minimal golfing language artifact.
+
+pip_minimal_golf := "Esoteric Suite"

@@ -1,0 +1,5 @@
+# Befunge++ source artifact
+# Challenge entry: 113
+# Purpose: Befunge with sequel energy.
+
+befunge_plusplus_grid := "Esoteric Suite"

@@ -1,0 +1,5 @@
+# Jot source artifact
+# Challenge entry: 105
+# Purpose: A smaller binary-ish cousin of Iota.
+
+jot_bit_combinator := "Esoteric Suite"

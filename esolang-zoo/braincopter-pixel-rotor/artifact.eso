@@ -1,0 +1,5 @@
+# Braincopter source artifact
+# Challenge entry: 058
+# Purpose: Brainfuck encoded by pixel color math.
+
+braincopter_pixel_rotor := "Esoteric Suite"

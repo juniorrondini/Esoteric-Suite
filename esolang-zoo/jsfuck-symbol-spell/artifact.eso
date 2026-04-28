@@ -1,0 +1,5 @@
+# JSFuck source artifact
+# Challenge entry: 051
+# Purpose: JavaScript using only `[]()+!` for maximum spite.
+
+jsfuck_symbol_spell := "Esoteric Suite"

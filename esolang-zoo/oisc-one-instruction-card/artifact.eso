@@ -1,0 +1,5 @@
+# OISC source artifact
+# Challenge entry: 078
+# Purpose: A one-instruction computer note for the tarpit shelf.
+
+oisc_one_instruction_card := "Esoteric Suite"

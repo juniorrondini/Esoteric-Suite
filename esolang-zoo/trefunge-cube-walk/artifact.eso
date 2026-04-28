@@ -1,0 +1,5 @@
+# Trefunge source artifact
+# Challenge entry: 097
+# Purpose: Funge-style execution in three dimensions.
+
+trefunge_cube_walk := "Esoteric Suite"

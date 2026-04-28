@@ -1,0 +1,5 @@
+# Cyclic Tag source artifact
+# Challenge entry: 128
+# Purpose: A cyclic tag-system note for theoretical computation.
+
+cyclic_tag_rotation := "Esoteric Suite"

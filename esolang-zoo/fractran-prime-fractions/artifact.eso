@@ -1,0 +1,5 @@
+# FRACTRAN source artifact
+# Challenge entry: 076
+# Purpose: John Conway style computation as fractions.
+
+fractran_prime_fractions := "Esoteric Suite"

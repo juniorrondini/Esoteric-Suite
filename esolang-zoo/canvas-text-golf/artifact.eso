@@ -1,0 +1,5 @@
+# Canvas source artifact
+# Challenge entry: 139
+# Purpose: A golfing language for compact text and art output.
+
+canvas_text_golf := "Esoteric Suite"

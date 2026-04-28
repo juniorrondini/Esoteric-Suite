@@ -1,0 +1,5 @@
+# Fish / ><> source artifact
+# Challenge entry: 122
+# Purpose: A 2D stack language with a swimming instruction pointer.
+
+fish_swim_stack := "Esoteric Suite"

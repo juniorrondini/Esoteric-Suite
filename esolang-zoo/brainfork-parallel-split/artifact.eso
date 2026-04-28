@@ -1,0 +1,5 @@
+# Brainfork source artifact
+# Challenge entry: 056
+# Purpose: Brainfuck with a process fork, because one pointer was too merciful.
+
+brainfork_parallel_split := "Esoteric Suite"

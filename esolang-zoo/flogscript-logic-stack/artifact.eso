@@ -1,0 +1,5 @@
+# FlogScript source artifact
+# Challenge entry: 101
+# Purpose: Obscure logic/stack/code-golf flavor in miniature.
+
+flogscript_logic_stack := "Esoteric Suite"

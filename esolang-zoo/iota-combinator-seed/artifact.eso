@@ -1,0 +1,5 @@
+# Iota source artifact
+# Challenge entry: 104
+# Purpose: A minimal combinator language seed.
+
+iota_combinator_seed := "Esoteric Suite"

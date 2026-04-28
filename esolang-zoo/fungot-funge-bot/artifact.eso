@@ -1,0 +1,5 @@
+# Fungot source artifact
+# Challenge entry: 100
+# Purpose: A bot-language artifact inspired by the Funge ecosystem.
+
+fungot_funge_bot := "Esoteric Suite"

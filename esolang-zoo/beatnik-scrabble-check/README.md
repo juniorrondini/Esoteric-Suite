@@ -1,17 +1,19 @@
-﻿# Beatnik: Scrabble Check
+# Beatnik: Beatnik Scrabble Check
 
-A Beatnik poem whose word scores are supposed to matter more than the words.
+Scrabble scoring drives execution.
 
 ## Files
 
-- $(System.Collections.Hashtable.file) - source artifact for Beatnik
+- `check.beatnik` - source artifact for Beatnik
 
 ## Run
 
-$(System.Collections.Hashtable.run)
+```bash
+# Install a Beatnik interpreter if one is available, then run check.beatnik with it.
+```
 
-Many of these languages require niche interpreters. This module still keeps a real source artifact in the repository so the suite can document the language without pretending the host machine has every esolang runtime installed.
+Many of these languages require niche interpreters. This module keeps a real source artifact in the repository so the suite can document the language without pretending every runtime is installed.
 
 ## Why it belongs here
 
-Beatnik is part of the extended Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.
+Beatnik is part of the Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.

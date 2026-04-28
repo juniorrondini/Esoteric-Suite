@@ -1,0 +1,5 @@
+# BitBitJump source artifact
+# Challenge entry: 077
+# Purpose: Everything is bits and jumps.
+
+bitbitjump_leap_table := "Esoteric Suite"

@@ -1,0 +1,5 @@
+# Japt source artifact
+# Challenge entry: 142
+# Purpose: JavaScript compressed until it starts looking like noise.
+
+japt_compressed_js := "Esoteric Suite"

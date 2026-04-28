@@ -1,0 +1,5 @@
+# Balsam source artifact
+# Challenge entry: 073
+# Purpose: An obscure esolang sketch with strange execution notes.
+
+balsam_odd_runner := "Esoteric Suite"

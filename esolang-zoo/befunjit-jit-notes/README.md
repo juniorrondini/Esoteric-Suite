@@ -1,17 +1,19 @@
-﻿# Befunjit: JIT Notes
+# Befunjit: Befunjit Jit Notes
 
-A variation/implementation-flavored Befunge artifact for the performance-curious.
+Befunge implementation weirdness.
 
 ## Files
 
-- $(System.Collections.Hashtable.file) - source artifact for Befunjit
+- `jit.bfj` - source artifact for Befunjit
 
 ## Run
 
-$(System.Collections.Hashtable.run)
+```bash
+# Install a Befunjit interpreter if one is available, then run jit.bfj with it.
+```
 
-Many of these languages require niche interpreters. This module still keeps a real source artifact in the repository so the suite can document the language without pretending the host machine has every esolang runtime installed.
+Many of these languages require niche interpreters. This module keeps a real source artifact in the repository so the suite can document the language without pretending every runtime is installed.
 
 ## Why it belongs here
 
-Befunjit is part of the extended Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.
+Befunjit is part of the Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.

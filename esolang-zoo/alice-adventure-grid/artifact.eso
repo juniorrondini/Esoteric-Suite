@@ -1,0 +1,5 @@
+# Alice source artifact
+# Challenge entry: 072
+# Purpose: A 2D adventure-flavored source artifact.
+
+alice_adventure_grid := "Esoteric Suite"

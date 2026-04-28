@@ -1,0 +1,5 @@
+# Minnow source artifact
+# Challenge entry: 124
+# Purpose: A smaller Fish-family descendant.
+
+minnow_small_fish := "Esoteric Suite"

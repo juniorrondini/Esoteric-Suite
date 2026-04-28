@@ -1,0 +1,5 @@
+# Bork source artifact
+# Challenge entry: 135
+# Purpose: A meme-language artifact in bork syntax.
+
+bork_meme_script := "Esoteric Suite"

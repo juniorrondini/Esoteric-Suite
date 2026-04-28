@@ -1,17 +1,19 @@
-﻿# COWSEL: Pasture Signal
+# COWSEL: Cowsel Pasture Signal
 
-A cow-universe variant artifact for the extremely niche pasture wing.
+Obscure cow-universe variant.
 
 ## Files
 
-- $(System.Collections.Hashtable.file) - source artifact for COWSEL
+- `signal.cowsel` - source artifact for COWSEL
 
 ## Run
 
-$(System.Collections.Hashtable.run)
+```bash
+# Install a COWSEL interpreter if one is available, then run signal.cowsel with it.
+```
 
-Many of these languages require niche interpreters. This module still keeps a real source artifact in the repository so the suite can document the language without pretending the host machine has every esolang runtime installed.
+Many of these languages require niche interpreters. This module keeps a real source artifact in the repository so the suite can document the language without pretending every runtime is installed.
 
 ## Why it belongs here
 
-COWSEL is part of the extended Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.
+COWSEL is part of the Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.

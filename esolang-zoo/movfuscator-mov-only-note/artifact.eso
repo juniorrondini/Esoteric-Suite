@@ -1,0 +1,5 @@
+# Movfuscator source artifact
+# Challenge entry: 080
+# Purpose: C compiled down to a universe of `mov`.
+
+movfuscator_mov_only_note := "Esoteric Suite"

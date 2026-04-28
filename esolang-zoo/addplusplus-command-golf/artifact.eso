@@ -1,0 +1,5 @@
+# Add++ source artifact
+# Challenge entry: 149
+# Purpose: Compact command golf with increment branding.
+
+addplusplus_command_golf := "Esoteric Suite"

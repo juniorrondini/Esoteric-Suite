@@ -1,0 +1,5 @@
+# Orthogonal source artifact
+# Challenge entry: 115
+# Purpose: 2D code oriented around hard directional turns.
+
+orthogonal_direction_grid := "Esoteric Suite"

@@ -1,0 +1,5 @@
+# Stax source artifact
+# Challenge entry: 141
+# Purpose: Code golf with compression and stack semantics.
+
+stax_compressed_stack := "Esoteric Suite"

@@ -1,17 +1,19 @@
-﻿# Mouse: Micro Script
+# Mouse: Mouse Micro Script
 
-A small old-language source sketch for the obscure classics shelf.
+Old, small, obscure.
 
 ## Files
 
-- $(System.Collections.Hashtable.file) - source artifact for Mouse
+- `script.mouse` - source artifact for Mouse
 
 ## Run
 
-$(System.Collections.Hashtable.run)
+```bash
+# Install a Mouse interpreter if one is available, then run script.mouse with it.
+```
 
-Many of these languages require niche interpreters. This module still keeps a real source artifact in the repository so the suite can document the language without pretending the host machine has every esolang runtime installed.
+Many of these languages require niche interpreters. This module keeps a real source artifact in the repository so the suite can document the language without pretending every runtime is installed.
 
 ## Why it belongs here
 
-Mouse is part of the extended Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.
+Mouse is part of the Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.

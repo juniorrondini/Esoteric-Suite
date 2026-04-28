@@ -1,0 +1,5 @@
+# Actually source artifact
+# Challenge entry: 065
+# Purpose: A code-golf language artifact with tiny trapdoor energy.
+
+actually_golf_trap := "Esoteric Suite"

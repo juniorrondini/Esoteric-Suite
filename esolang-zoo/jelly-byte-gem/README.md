@@ -1,17 +1,19 @@
-﻿# Jelly: Byte Gem
+# Jelly: Jelly Byte Gem
 
-A tiny Jelly artifact for the code-golf corner of the suite.
+Extreme code-golf glyphs.
 
 ## Files
 
-- $(System.Collections.Hashtable.file) - source artifact for Jelly
+- `gem.jelly` - source artifact for Jelly
 
 ## Run
 
-$(System.Collections.Hashtable.run)
+```bash
+# Install a Jelly interpreter if one is available, then run gem.jelly with it.
+```
 
-Many of these languages require niche interpreters. This module still keeps a real source artifact in the repository so the suite can document the language without pretending the host machine has every esolang runtime installed.
+Many of these languages require niche interpreters. This module keeps a real source artifact in the repository so the suite can document the language without pretending every runtime is installed.
 
 ## Why it belongs here
 
-Jelly is part of the extended Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.
+Jelly is part of the Esoteric Suite language wall: useful structure wrapped around a language choice that makes future maintainers blink twice.
