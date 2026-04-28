@@ -17,11 +17,10 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,lua,haskell,nim&theme=dark" alt="Python, Lua, Haskell and Nim logos">
+  <img src="https://skillicons.dev/icons?i=py,lua,haskell,nim,fortran,forth&theme=dark" alt="Python, Lua, Haskell, Nim, Fortran and Forth logos">
 </p>
 
 <p align="center">
-  <img alt="Fortran" src="https://img.shields.io/badge/Fortran-734F96?style=for-the-badge&logo=fortran&logoColor=white">
   <img alt="Prolog" src="https://img.shields.io/badge/Prolog-E61B23?style=for-the-badge&logo=prolog&logoColor=white">
   <img alt="COBOL" src="https://img.shields.io/badge/COBOL-052FAD?style=for-the-badge&logo=ibm&logoColor=white">
   <img alt="GNU toolchains" src="https://img.shields.io/badge/GNU%20toolchains-111827?style=for-the-badge&logo=gnu&logoColor=white">
@@ -55,7 +54,7 @@ The joke is the language choice. The engineering is not a joke.
 
 ## Language Wall
 
-GitHub README pages need visuals that wrap cleanly. Recognizable ecosystems use real logos via Skill Icons or Shields. Esolangs without official logos use compact monogram badges, so all 50 languages stay visible without a giant cropped image.
+GitHub README pages need visuals that wrap cleanly. Recognizable ecosystems use Skill Icons where available; Prolog, COBOL, and toolchains use Shields fallbacks. Esolangs without official logo support use compact monogram badges, so all 50 languages stay visible without a giant cropped image.
 
 ### Full Tool Languages
 
