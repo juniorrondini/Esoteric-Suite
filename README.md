@@ -1,592 +1,417 @@
-<p align="center">
-  <img src="assets/esoteric-gear-logo.gif" alt="Animated Esoteric Suite gear logo with moving language plates" width="420">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-cover-dark.svg">
+  <img src="assets/readme-cover-light.svg" alt="Esoteric Suite — Useful tools. Unreasonable syntax. An open-source toolkit and programming language museum." width="100%">
+</picture>
 
-<h1 align="center">Esoteric Suite</h1>
-
-<p align="center">
-  <strong>Useful tools written in the most useless languages possible.</strong>
-</p>
+<p align="center"><strong>Useful tools written in the most useless languages possible.</strong></p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-22C55E.svg"></a>
-  <img alt="Esolang challenge" src="https://img.shields.io/badge/esolang%20challenge-150%2F150-22C55E.svg">
-  <img alt="Modules" src="https://img.shields.io/badge/modules-151-F59E0B.svg">
-  <img alt="Zoo artifacts" src="https://img.shields.io/badge/zoo%20artifacts-137-8B5CF6.svg">
-  <img alt="Status" src="https://img.shields.io/badge/status-usefully%20cursed-EF4444.svg">
+  <a href="#quick-start"><strong>Try a demo</strong></a> &nbsp; · &nbsp;
+  <a href="#featured-tools">The tools</a> &nbsp; · &nbsp;
+  <a href="#esolang-zoo">Explore the zoo</a> &nbsp; · &nbsp;
+  <a href="#language-index">Full index</a> &nbsp; · &nbsp;
+  <a href="LICENSE">MIT license</a>
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,lua,haskell,nim,fortran&theme=dark" alt="Python, JavaScript, Lua, Haskell, Nim and Fortran icons">
-</p>
+| Tool modules | Zoo exhibits | Catalog entries |
+| :---: | :---: | :---: |
+| **14** | **137** | **150** |
 
-<p align="center">
-  <img alt="Prolog" src="https://img.shields.io/badge/Prolog-E61B23?style=for-the-badge&logo=prolog&logoColor=white">
-  <img alt="COBOL" src="https://img.shields.io/badge/COBOL-052FAD?style=for-the-badge&logo=ibm&logoColor=white">
-  <img alt="Brainfuck" src="https://img.shields.io/badge/Brainfuck-22C55E?style=for-the-badge">
-  <img alt="Whitespace" src="https://img.shields.io/badge/Whitespace-F59E0B?style=for-the-badge">
-  <img alt="Befunge" src="https://img.shields.io/badge/Befunge-8B5CF6?style=for-the-badge">
-  <img alt="LOLCODE" src="https://img.shields.io/badge/LOLCODE-EF4444?style=for-the-badge">
-</p>
+Esoteric Suite is a collection of small utilities, playful language experiments and source artifacts. Serve HTTP responses from Brainfuck programs, manage a todo list with a LOLCODE-themed runner, or take a detour through a language where programs look like paintings.
 
-<p align="center">
-  <a href="#quick-start"><strong>Quick Start</strong></a>
-  &middot;
-  <a href="#featured-tools"><strong>Featured Tools</strong></a>
-  &middot;
-  <a href="#language-wall"><strong>Language Wall</strong></a>
-  &middot;
-  <a href="#language-index"><strong>Language Index</strong></a>
-  &middot;
-  <a href="esolang-zoo/"><strong>Esolang Zoo</strong></a>
-  &middot;
-  <a href="#gallery"><strong>Gallery</strong></a>
-</p>
-
-## What Is This?
-
-Esoteric Suite is a curated open-source toolkit and language museum. It combines real runnable utilities, compact source artifacts, and a clean linkable catalog for esoteric programming languages.
-
-The joke is the language choice. The engineering is not a joke.
-
-| Signal | Detail |
-|--------|--------|
-| 14 full tools | Runnable modules such as a Brainfuck API, LOLCODE todo CLI, Rockstar tax calculator, Lua RPG engine, and COBOL payroll. |
-| 137 zoo artifacts | Compact source modules for requested esolang entries, each with a source file and local README. |
-| 150/150 coverage | Every requested atrocity entry is represented. Aliases and already-covered variants point to existing modules instead of becoming duplicates. |
-| Viral landing page | The root README is the public showcase and source of truth. |
-| Deep links | `esolang-zoo/README.md` is the catalog; per-module READMEs are link targets for individual languages. |
-| Animated identity | A real raster gear-logo GIF anchors the project instead of a plain SVG placeholder. |
-
-## Language Wall
-
-The README keeps the visual wall up front for GitHub browsing. Real ecosystems use Skill Icons where they exist; esolangs without official logos use compact Shields badges so the project still reads like a polished language museum instead of a plain checklist.
-
-### Core Runtime Icons
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,lua,haskell,nim,fortran&theme=dark" alt="Core runtime language icons">
-</p>
-
-### Full Tool Languages
-
-<p align="center">
-  <img alt="Brainfuck" src="https://img.shields.io/badge/BF-Brainfuck-22C55E?style=for-the-badge">
-  <img alt="Whitespace" src="https://img.shields.io/badge/WS-Whitespace-F59E0B?style=for-the-badge">
-  <img alt="Befunge" src="https://img.shields.io/badge/%3E%3C-Befunge-8B5CF6?style=for-the-badge">
-  <img alt="LOLCODE" src="https://img.shields.io/badge/LOL-LOLCODE-22C55E?style=for-the-badge">
-  <img alt="Chef" src="https://img.shields.io/badge/Chef-Recipe%20Code-EF4444?style=for-the-badge">
-  <img alt="ArnoldC" src="https://img.shields.io/badge/AC-ArnoldC-8B5CF6?style=for-the-badge">
-  <img alt="Rockstar" src="https://img.shields.io/badge/RS-Rockstar-F59E0B?style=for-the-badge">
-</p>
-
-### Classic Zoo Badges
-
-<p align="center">
-  <img alt="Malbolge" src="https://img.shields.io/badge/01-Malbolge-EF4444?style=flat-square">
-  <img alt="INTERCAL" src="https://img.shields.io/badge/02-INTERCAL-8B5CF6?style=flat-square">
-  <img alt="Piet" src="https://img.shields.io/badge/05-Piet-F59E0B?style=flat-square">
-  <img alt="Shakespeare" src="https://img.shields.io/badge/08-Shakespeare-22C55E?style=flat-square">
-  <img alt="Ook!" src="https://img.shields.io/badge/11-Ook!-EF4444?style=flat-square">
-  <img alt="Cow" src="https://img.shields.io/badge/12-Cow-8B5CF6?style=flat-square">
-  <img alt="Chicken" src="https://img.shields.io/badge/13-Chicken-F59E0B?style=flat-square">
-  <img alt="Velato" src="https://img.shields.io/badge/14-Velato-22C55E?style=flat-square">
-  <img alt="Beatnik" src="https://img.shields.io/badge/15-Beatnik-EF4444?style=flat-square">
-  <img alt="BQN" src="https://img.shields.io/badge/16-BQN-8B5CF6?style=flat-square">
-  <img alt="GolfScript" src="https://img.shields.io/badge/17-GolfScript-F59E0B?style=flat-square">
-  <img alt="Jelly" src="https://img.shields.io/badge/18-Jelly-22C55E?style=flat-square">
-  <img alt="05AB1E" src="https://img.shields.io/badge/19-05AB1E-EF4444?style=flat-square">
-  <img alt="Pyth" src="https://img.shields.io/badge/20-Pyth-8B5CF6?style=flat-square">
-  <img alt="Brachylog" src="https://img.shields.io/badge/21-Brachylog-F59E0B?style=flat-square">
-  <img alt="Vyxal" src="https://img.shields.io/badge/22-Vyxal-22C55E?style=flat-square">
-  <img alt="HQ9+" src="https://img.shields.io/badge/23-HQ9%2B-EF4444?style=flat-square">
-  <img alt="Glass" src="https://img.shields.io/badge/24-Glass-8B5CF6?style=flat-square">
-  <img alt="FALSE" src="https://img.shields.io/badge/25-FALSE-F59E0B?style=flat-square">
-  <img alt="Unlambda" src="https://img.shields.io/badge/26-Unlambda-22C55E?style=flat-square">
-  <img alt="Lazy K" src="https://img.shields.io/badge/27-Lazy%20K-EF4444?style=flat-square">
-  <img alt="SKI" src="https://img.shields.io/badge/28-SKI-8B5CF6?style=flat-square">
-  <img alt="Thue" src="https://img.shields.io/badge/29-Thue-F59E0B?style=flat-square">
-  <img alt="Underload" src="https://img.shields.io/badge/30-Underload-22C55E?style=flat-square">
-  <img alt="Befunge-98" src="https://img.shields.io/badge/31-Befunge--98-EF4444?style=flat-square">
-  <img alt="Taxi" src="https://img.shields.io/badge/33-Taxi-F59E0B?style=flat-square">
-  <img alt="TrumpScript" src="https://img.shields.io/badge/35-TrumpScript-22C55E?style=flat-square">
-  <img alt="Emojicode" src="https://img.shields.io/badge/36-Emojicode-EF4444?style=flat-square">
-  <img alt="DreamBerd" src="https://img.shields.io/badge/37-DreamBerd-8B5CF6?style=flat-square">
-  <img alt="Whenever" src="https://img.shields.io/badge/39-Whenever-22C55E?style=flat-square">
-  <img alt="PATH" src="https://img.shields.io/badge/42-PATH-F59E0B?style=flat-square">
-  <img alt="Hexagony" src="https://img.shields.io/badge/44-Hexagony-EF4444?style=flat-square">
-  <img alt="Labyrinth" src="https://img.shields.io/badge/45-Labyrinth-8B5CF6?style=flat-square">
-  <img alt="Marbelous" src="https://img.shields.io/badge/46-Marbelous-F59E0B?style=flat-square">
-</p>
-
-### Expansion Highlights
-
-<p align="center">
-  <img alt="JSFuck" src="https://img.shields.io/badge/051-JSFuck-EF4444?style=flat-square">
-  <img alt="JS-NoAlnum" src="https://img.shields.io/badge/052-JS--NoAlnum-8B5CF6?style=flat-square">
-  <img alt="Brain-Flak" src="https://img.shields.io/badge/054-Brain--Flak-F59E0B?style=flat-square">
-  <img alt="Brainloller" src="https://img.shields.io/badge/057-Brainloller-22C55E?style=flat-square">
-  <img alt="Retina" src="https://img.shields.io/badge/068-Retina-EF4444?style=flat-square">
-  <img alt="FRACTRAN" src="https://img.shields.io/badge/076-FRACTRAN-8B5CF6?style=flat-square">
-  <img alt="Subleq" src="https://img.shields.io/badge/079-Subleq-F59E0B?style=flat-square">
-  <img alt="Rule 110" src="https://img.shields.io/badge/082-Rule%20110-22C55E?style=flat-square">
-  <img alt="SNUSP" src="https://img.shields.io/badge/091-SNUSP-EF4444?style=flat-square">
-  <img alt="Funge-98" src="https://img.shields.io/badge/099-Funge--98-8B5CF6?style=flat-square">
-  <img alt="Iota" src="https://img.shields.io/badge/104-Iota-F59E0B?style=flat-square">
-  <img alt="Deadfish" src="https://img.shields.io/badge/119-Deadfish-22C55E?style=flat-square">
-  <img alt="Fish" src="https://img.shields.io/badge/122-Fish-EF4444?style=flat-square">
-  <img alt="CJam" src="https://img.shields.io/badge/137-CJam-8B5CF6?style=flat-square">
-  <img alt="Charcoal" src="https://img.shields.io/badge/138-Charcoal-F59E0B?style=flat-square">
-  <img alt="Japt" src="https://img.shields.io/badge/142-Japt-22C55E?style=flat-square">
-  <img alt="Husk" src="https://img.shields.io/badge/143-Husk-EF4444?style=flat-square">
-  <img alt="MATL" src="https://img.shields.io/badge/146-MATL-8B5CF6?style=flat-square">
-  <img alt="Add++" src="https://img.shields.io/badge/149-Add%2B%2B-F59E0B?style=flat-square">
-</p>
-
-## Repo Structure Policy
-
-This repository intentionally has three documentation levels:
-
-| Level | File | Purpose |
-|-------|------|---------|
-| Public landing | [`README.md`](README.md) | Viral front page, stats, quick links, featured tools, and the complete 150-entry index. |
-| Catalog | [`esolang-zoo/README.md`](esolang-zoo/) | Zoo-only index with duplicate policy and artifact links. |
-| Module pages | `*/README.md` | Local run notes and direct landing pages for each language/module link. |
-
-The many READMEs inside `esolang-zoo/` are intentional: they make every language shareable as its own link. The main README still owns the story and the complete index.
+**Pick your route:** run a portable demo, try a native-language tool, or browse the museum. The catalog includes aliases that share an existing module; 150 entries does not mean 150 separate runtimes.
 
 ## Quick Start
 
-Clone the repository and run the portable demos:
+The portable demos use **Python 3.10+** and its standard library. Start with the Brainfuck smoke runner — it prints three route responses and exits:
 
 ```bash
 git clone https://github.com/juniorrondini/Esoteric-Suite.git
 cd Esoteric-Suite
-
 python brainfuck-api/run.py
-python lolcode-todo/run.py
-python rockstar-tax/run.py
-python chef-recipe-calc/run.py
-python befunge-maze/run.py
-python arnold-motivator/run.py
 ```
 
-The wrappers use only the Python standard library. Native modules document their own runtime commands.
+```text
+/health -> ok
+/hello -> Hello from Brainfuck API
+/version -> 1.0.0
+```
+
+On systems where Python 3 is named `python3`, use that command instead.
+
+<details>
+<summary><strong>Keep going</strong> · more portable demos</summary>
+
+Run these from the repository root:
+
+```bash
+python lolcode-todo/run.py
+python rockstar-tax/tax.py salary 5000
+python chef-recipe-calc/run.py scale --servings 6
+python chef-recipe-calc/run.py convert 3 cup tbsp
+python befunge-maze/run.py
+python arnold-motivator/run.py --name Developer --count 2
+```
+
+The todo smoke runner uses temporary storage and cleans it up. The interactive [todo CLI](lolcode-todo/) saves tasks to `.lolcode_todo.json` in the current directory by default.
+
+</details>
+
+<details>
+<summary><strong>Serve an actual HTTP request</strong> · the Brainfuck API</summary>
+
+Start the server in one terminal:
+
+```bash
+python brainfuck-api/api.py --port 8080
+```
+
+Then use a second terminal:
+
+```bash
+curl http://localhost:8080/hello
+curl http://localhost:8080/health
+curl http://localhost:8080/version
+```
+
+The Python HTTP layer selects a `.bf` program, runs it through the included Brainfuck interpreter and returns its output as plain text.
+
+</details>
 
 ## Featured Tools
 
-| Module | Language | What it does | Try it |
-|--------|----------|--------------|--------|
-| [`brainfuck-api`](brainfuck-api/) | Brainfuck + Python | Mini REST API with `/health`, `/hello`, `/version` | `python brainfuck-api/api.py --port 8080` |
-| [`lolcode-todo`](lolcode-todo/) | LOLCODE + Python | Todo CLI with add/list/done/remove | `python lolcode-todo/todo.py add "Learn Brainfuck"` |
-| [`rockstar-tax`](rockstar-tax/) | Rockstar + Python | Salary tax calculator | `python rockstar-tax/tax.py salary 5000` |
-| [`whitespace-vault`](whitespace-vault/) | Whitespace + Python | Reversible whitespace password hiding | `python whitespace-vault/vault.py encode "mypassword"` |
-| [`chef-recipe-calc`](chef-recipe-calc/) | Chef + Python | Recipe scaling and kitchen unit conversion | `python chef-recipe-calc/run.py scale --servings 6` |
-| [`befunge-maze`](befunge-maze/) | Befunge + Python | Deterministic terminal maze demo | `python befunge-maze/run.py` |
-| [`arnold-motivator`](arnold-motivator/) | ArnoldC + Python | Motivational quote generator | `python arnold-motivator/run.py --count 2` |
-| [`prolog-detective`](prolog-detective/) | Prolog | Logic case with suspects, alibis, evidence | `swipl -s prolog-detective/detective.pl` |
-| [`cobol-payroll`](cobol-payroll/) | COBOL | Gross pay, fictional tax, net pay | `cobc -x cobol-payroll/payroll.cob -o payroll` |
-| [`fortran-weather`](fortran-weather/) | Fortran | Average, minimum, maximum temperature | `gfortran fortran-weather/weather.f90 -o weather` |
-| [`forth-stack-game`](forth-stack-game/) | Forth | Stack-based score counter | `gforth forth-stack-game/stack_game.fs` |
-| [`lua-rpg-engine`](lua-rpg-engine/) | Lua | Tiny text RPG battle loop | `lua lua-rpg-engine/main.lua` |
-| [`haskell-budget`](haskell-budget/) | Haskell | Income, expenses, final balance | `runghc haskell-budget/Main.hs` |
-| [`nim-fastgrep`](nim-fastgrep/) | Nim | Minimal grep-style file search | `nim c -r nim-fastgrep/fastgrep.nim needle file.txt` |
+### Portable demos
 
-## Expansion Pack
+Seven modules you can explore with Python alone. Brainfuck executes through the included interpreter; the other modules pair esoteric source artifacts with Python implementations of the demo behavior.
 
-The requested 51-150 expansion is now represented in the root README and in the zoo catalog. It adds 94 new source-artifact modules and reuses 6 existing modules where the request was an alias or already-covered variant.
+| Tool | What to try |
+| :--- | :--- |
+| [**Brainfuck API**](brainfuck-api/) | HTTP responses generated by Brainfuck programs: `/health`, `/hello` and `/version`. |
+| [**LOLCODE Todo**](lolcode-todo/) | Add, list, complete and remove tasks from a small persistent CLI. |
+| [**Rockstar Tax**](rockstar-tax/) | A salary calculator with a fictional flat tax and a rock-lyric source artifact. |
+| [**Whitespace Vault**](whitespace-vault/) | Reversible text encoding with spaces, tabs and newlines for demos and puzzles. |
+| [**Chef Recipe Calc**](chef-recipe-calc/) | Scale a pancake recipe and convert common kitchen units. |
+| [**Befunge Maze**](befunge-maze/) | Generate a deterministic terminal maze with a start and an exit. |
+| [**ArnoldC Motivator**](arnold-motivator/) | Get motivational lines with more action-movie energy than strictly necessary. |
 
-| Result | Count |
-|--------|------:|
-| New zoo modules from entries 51-150 | 94 |
-| Reused existing coverage | 6 |
-| Total requested entries covered | 150 |
+### Native-language detours
 
-<details>
-<summary>Show added modules from entries 51-150</summary>
+Seven more modules for when you want to use the language's own runtime. Each linked README contains its command and prerequisites.
 
-| # | Language | Module |
-| ---: | ---------- | -------- |
-| 051 | JSFuck | [`jsfuck-symbol-spell`](esolang-zoo/jsfuck-symbol-spell/) |
-| 052 | JS-NoAlnum | [`js-noalnum-escape-hatch`](esolang-zoo/js-noalnum-escape-hatch/) |
-| 053 | JScrewIt | [`jscrewit-encoder-note`](esolang-zoo/jscrewit-encoder-note/) |
-| 054 | Brain-Flak | [`brain-flak-bracket-balance`](esolang-zoo/brain-flak-bracket-balance/) |
-| 055 | Brain-Flueue | [`brain-flueue-queue-loop`](esolang-zoo/brain-flueue-queue-loop/) |
-| 056 | Brainfork | [`brainfork-parallel-split`](esolang-zoo/brainfork-parallel-split/) |
-| 057 | Brainloller | [`brainloller-color-path`](esolang-zoo/brainloller-color-path/) |
-| 058 | Braincopter | [`braincopter-pixel-rotor`](esolang-zoo/braincopter-pixel-rotor/) |
-| 059 | Ook? Ook! | [`ook-question-banana-signal`](esolang-zoo/ook-question-banana-signal/) |
-| 060 | DerpPlusPlus | [`derpplusplus-meme-counter`](esolang-zoo/derpplusplus-meme-counter/) |
-| 061 | LOLCODE 1337 | [`lolcode-1337-legacy-meme`](esolang-zoo/lolcode-1337-legacy-meme/) |
-| 062 | Dogescript | [`dogescript-wow-counter`](esolang-zoo/dogescript-wow-counter/) |
-| 063 | Dogeon | [`dogeon-dungeon-meme`](esolang-zoo/dogeon-dungeon-meme/) |
-| 064 | Keg | [`keg-stack-tap`](esolang-zoo/keg-stack-tap/) |
-| 065 | Actually | [`actually-golf-trap`](esolang-zoo/actually-golf-trap/) |
-| 066 | Seriously | [`seriously-not-serious`](esolang-zoo/seriously-not-serious/) |
-| 067 | Stuck | [`stuck-stack-lock`](esolang-zoo/stuck-stack-lock/) |
-| 068 | Retina | [`retina-regex-ledger`](esolang-zoo/retina-regex-ledger/) |
-| 069 | /// | [`slash-substitution-rules`](esolang-zoo/slash-substitution-rules/) |
-| 070 | 2L | [`twol-two-dimensional-pin`](esolang-zoo/twol-two-dimensional-pin/) |
-| 071 | 4D | [`fourd-hypergrid-note`](esolang-zoo/fourd-hypergrid-note/) |
-| 072 | Alice | [`alice-adventure-grid`](esolang-zoo/alice-adventure-grid/) |
-| 073 | Balsam | [`balsam-odd-runner`](esolang-zoo/balsam-odd-runner/) |
-| 074 | BlooP | [`bloop-bounded-loop`](esolang-zoo/bloop-bounded-loop/) |
-| 075 | FlooP | [`floop-unbounded-loop`](esolang-zoo/floop-unbounded-loop/) |
-| 076 | FRACTRAN | [`fractran-prime-fractions`](esolang-zoo/fractran-prime-fractions/) |
-| 077 | BitBitJump | [`bitbitjump-leap-table`](esolang-zoo/bitbitjump-leap-table/) |
-| 078 | OISC | [`oisc-one-instruction-card`](esolang-zoo/oisc-one-instruction-card/) |
-| 079 | Subleq | [`subleq-countdown`](esolang-zoo/subleq-countdown/) |
-| 080 | Movfuscator | [`movfuscator-mov-only-note`](esolang-zoo/movfuscator-mov-only-note/) |
-| 081 | Minsky Machine | [`minsky-register-machine`](esolang-zoo/minsky-register-machine/) |
-| 082 | Rule 110 | [`rule110-cellular-strip`](esolang-zoo/rule110-cellular-strip/) |
-| 083 | Langton's Ant | [`langtons-ant-turn-table`](esolang-zoo/langtons-ant-turn-table/) |
-| 084 | Wireworld | [`wireworld-circuit-spark`](esolang-zoo/wireworld-circuit-spark/) |
-| 085 | Orca | [`orca-music-grid`](esolang-zoo/orca-music-grid/) |
-| 086 | Elektra | [`elektra-circuit-flow`](esolang-zoo/elektra-circuit-flow/) |
-| 087 | Aheui | [`aheui-hangul-stack`](esolang-zoo/aheui-hangul-stack/) |
-| 088 | Bongard-LOGO | [`bongard-logo-shape-test`](esolang-zoo/bongard-logo-shape-test/) |
-| 089 | FALSEScript | [`falsescript-stack-parody`](esolang-zoo/falsescript-stack-parody/) |
-| 090 | Muriel | [`muriel-self-modifying-card`](esolang-zoo/muriel-self-modifying-card/) |
-| 091 | SNUSP | [`snusp-path-runner`](esolang-zoo/snusp-path-runner/) |
-| 092 | Modular SNUSP | [`modular-snusp-subroutine`](esolang-zoo/modular-snusp-subroutine/) |
-| 093 | Wierd | [`wierd-wire-path`](esolang-zoo/wierd-wire-path/) |
-| 094 | Rail | [`rail-track-switch`](esolang-zoo/rail-track-switch/) |
-| 095 | Railroad | [`railroad-flow-line`](esolang-zoo/railroad-flow-line/) |
-| 097 | Trefunge | [`trefunge-cube-walk`](esolang-zoo/trefunge-cube-walk/) |
-| 098 | Unefunge | [`unefunge-line-walk`](esolang-zoo/unefunge-line-walk/) |
-| 099 | Funge-98 | [`funge98-spec-card`](esolang-zoo/funge98-spec-card/) |
-| 100 | Fungot | [`fungot-funge-bot`](esolang-zoo/fungot-funge-bot/) |
-| 101 | FlogScript | [`flogscript-logic-stack`](esolang-zoo/flogscript-logic-stack/) |
-| 103 | Lazy Bird | [`lazy-bird-combinator`](esolang-zoo/lazy-bird-combinator/) |
-| 104 | Iota | [`iota-combinator-seed`](esolang-zoo/iota-combinator-seed/) |
-| 105 | Jot | [`jot-bit-combinator`](esolang-zoo/jot-bit-combinator/) |
-| 106 | Barker's Lambda Calculus | [`barkers-lambda-calculus-note`](esolang-zoo/barkers-lambda-calculus-note/) |
-| 107 | Omam | [`omam-minimal-rule`](esolang-zoo/omam-minimal-rule/) |
-| 108 | Nhohnhehr | [`nhohnhehr-encoding-bug`](esolang-zoo/nhohnhehr-encoding-bug/) |
-| 109 | Noit o' mnain worb | [`noit-o-mnain-worb-reversal`](esolang-zoo/noit-o-mnain-worb-reversal/) |
-| 110 | Qdeql | [`qdeql-queue-dance`](esolang-zoo/qdeql-queue-dance/) |
-| 111 | Emmental | [`emmental-self-modifying-cheese`](esolang-zoo/emmental-self-modifying-cheese/) |
-| 113 | Befunge++ | [`befunge-plusplus-grid`](esolang-zoo/befunge-plusplus-grid/) |
-| 114 | Befreak | [`befreak-grid-weirdness`](esolang-zoo/befreak-grid-weirdness/) |
-| 115 | Orthogonal | [`orthogonal-direction-grid`](esolang-zoo/orthogonal-direction-grid/) |
-| 116 | Cardinal | [`cardinal-multipointer-grid`](esolang-zoo/cardinal-multipointer-grid/) |
-| 118 | AsciiDots | [`asciidots-dot-flow`](esolang-zoo/asciidots-dot-flow/) |
-| 119 | Deadfish | [`deadfish-accumulator`](esolang-zoo/deadfish-accumulator/) |
-| 120 | Deadfish~ | [`deadfish-tilde-variant`](esolang-zoo/deadfish-tilde-variant/) |
-| 121 | Deadfish x | [`deadfish-x-dlc`](esolang-zoo/deadfish-x-dlc/) |
-| 122 | Fish / ><> | [`fish-swim-stack`](esolang-zoo/fish-swim-stack/) |
-| 124 | Minnow | [`minnow-small-fish`](esolang-zoo/minnow-small-fish/) |
-| 125 | Shifty | [`shifty-bit-drift`](esolang-zoo/shifty-bit-drift/) |
-| 126 | BitChanger | [`bitchanger-bit-flip`](esolang-zoo/bitchanger-bit-flip/) |
-| 127 | Bitwise Cyclic Tag | [`bitwise-cyclic-tag-rules`](esolang-zoo/bitwise-cyclic-tag-rules/) |
-| 128 | Cyclic Tag | [`cyclic-tag-rotation`](esolang-zoo/cyclic-tag-rotation/) |
-| 129 | Tag system | [`tag-system-rewrite`](esolang-zoo/tag-system-rewrite/) |
-| 130 | Thutu | [`thutu-rewrite-rules`](esolang-zoo/thutu-rewrite-rules/) |
-| 131 | AlphaBeta | [`alphabeta-symbol-game`](esolang-zoo/alphabeta-symbol-game/) |
-| 132 | Bitch | [`bitch-edgy-stack`](esolang-zoo/bitch-edgy-stack/) |
-| 133 | BitchX | [`bitchx-edgier-stack`](esolang-zoo/bitchx-edgier-stack/) |
-| 134 | Blargh! | [`blargh-noise-program`](esolang-zoo/blargh-noise-program/) |
-| 135 | Bork | [`bork-meme-script`](esolang-zoo/bork-meme-script/) |
-| 137 | CJam | [`cjam-stack-golf`](esolang-zoo/cjam-stack-golf/) |
-| 138 | Charcoal | [`charcoal-ascii-banner`](esolang-zoo/charcoal-ascii-banner/) |
-| 139 | Canvas | [`canvas-text-golf`](esolang-zoo/canvas-text-golf/) |
-| 140 | SOGL | [`sogl-string-art`](esolang-zoo/sogl-string-art/) |
-| 141 | Stax | [`stax-compressed-stack`](esolang-zoo/stax-compressed-stack/) |
-| 142 | Japt | [`japt-compressed-js`](esolang-zoo/japt-compressed-js/) |
-| 143 | Husk | [`husk-functional-golf`](esolang-zoo/husk-functional-golf/) |
-| 144 | Gaia | [`gaia-golf-symbols`](esolang-zoo/gaia-golf-symbols/) |
-| 145 | Neim | [`neim-obscure-golf`](esolang-zoo/neim-obscure-golf/) |
-| 146 | MATL | [`matl-matrix-golf`](esolang-zoo/matl-matrix-golf/) |
-| 147 | Ohm | [`ohm-physics-golf`](esolang-zoo/ohm-physics-golf/) |
-| 148 | Pip | [`pip-minimal-golf`](esolang-zoo/pip-minimal-golf/) |
-| 149 | Add++ | [`addplusplus-command-golf`](esolang-zoo/addplusplus-command-golf/) |
-| 150 | Funky | [`funky-functional-golf`](esolang-zoo/funky-functional-golf/) |
+| Tool | Language / runtime | What it does |
+| :--- | :--- | :--- |
+| [**Logic Detective**](prolog-detective/) | Prolog · SWI-Prolog | Explore suspects, alibis and evidence. |
+| [**Payroll**](cobol-payroll/) | COBOL · GnuCOBOL | Calculate gross pay, fictional tax and net pay. |
+| [**Weather Stats**](fortran-weather/) | Fortran · GFortran | Compute average, minimum and maximum temperatures. |
+| [**Stack Game**](forth-stack-game/) | Forth · Gforth | Push points onto a stack and calculate a score. |
+| [**RPG Engine**](lua-rpg-engine/) | Lua | Play through a small text battle loop. |
+| [**Budget Tracker**](haskell-budget/) | Haskell · GHC / runghc | Summarize income, expenses and the final balance. |
+| [**Fastgrep**](nim-fastgrep/) | Nim | Search a file for matching lines. |
 
-</details>
+## Esolang Zoo
 
-<details>
-<summary>Show entries mapped to existing coverage</summary>
+**137 compact exhibits**, each with a source artifact and a local README. Some are programs to inspect; others are sketches, demonstrations or implementation notes. Runtime requirements vary by exhibit.
 
-| # | Language | Module | Atrocity |
-| ---: | ---------- | -------- | ---------- |
-| 096 | Befunge with Funge-Space | [`befunge98-spacewalk`](esolang-zoo/befunge98-spacewalk/) | Already covered by the Befunge-98 spacewalk artifact, which uses Funge-Space semantics. |
-| 102 | Whenever | [`whenever-chaos-scheduler`](esolang-zoo/whenever-chaos-scheduler/) | Already covered by the existing Whenever scheduler artifact. |
-| 112 | PATH | [`path-route-runner`](esolang-zoo/path-route-runner/) | Already covered by the existing PATH route runner artifact. |
-| 117 | Befunjit | [`befunjit-jit-notes`](esolang-zoo/befunjit-jit-notes/) | Already covered by the existing Befunjit notes artifact. |
-| 123 | ><> | [`fish-swim-stack`](esolang-zoo/fish-swim-stack/) | Alias of Fish; covered by the new Fish / ><> module. |
-| 136 | Brachylog v2 | [`brachylog-logic-golf`](esolang-zoo/brachylog-logic-golf/) | Covered by the existing Brachylog logic-golf module to avoid a version-only duplicate. |
+| Follow your curiosity | Start here |
+| :--- | :--- |
+| **The classics** | [Malbolge](esolang-zoo/malbolge-impossible-check/) · [INTERCAL](esolang-zoo/intercal-politeness-check/) · [FALSE](esolang-zoo/false-stack-calc/) |
+| **Code as art** | [Piet](esolang-zoo/piet-pixel-art/) · [Shakespeare](esolang-zoo/shakespeare-drama-validator/) · [Velato](esolang-zoo/velato-score-alert/) |
+| **Spatial thinking** | [Hexagony](esolang-zoo/hexagony-grid-demo/) · [Labyrinth](esolang-zoo/labyrinth-number-maze/) · [AsciiDots](esolang-zoo/asciidots-dot-flow/) |
+| **Tiny programs** | [GolfScript](esolang-zoo/golfscript-receipt/) · [Jelly](esolang-zoo/jelly-byte-gem/) · [05AB1E](esolang-zoo/05ab1e-stack-spark/) |
+| **Strange machines** | [FRACTRAN](esolang-zoo/fractran-prime-fractions/) · [Subleq](esolang-zoo/subleq-countdown/) · [Rule 110](esolang-zoo/rule110-cellular-strip/) |
+| **Internet energy** | [Dogescript](esolang-zoo/dogescript-wow-counter/) · [Chicken](esolang-zoo/chicken-counter/) · [Ook!](esolang-zoo/ook-banana-counter/) |
 
-</details>
+<p align="right"><a href="esolang-zoo/README.md"><strong>Browse the zoo catalog →</strong></a></p>
 
 ## Language Index
 
-The complete index lives here in the root README so the project front page remains the source of truth. The same zoo entries are also grouped in [`esolang-zoo/README.md`](esolang-zoo/) for catalog browsing.
+All **150 catalog entries**, grouped into six shelves. Open a shelf and choose a language to visit its module. Entries marked **↗** reuse an existing module for an alias or related variant.
 
-<details open>
-<summary>Full tools</summary>
+<details>
+<summary><strong>001–025</strong> · Classics, memes &amp; code golf</summary>
 
-| # | Language | Module | Atrocity | Tier |
-| ---: | ---------- | -------- | ---------- | ------ |
-| 003 | Brainfuck | [`brainfuck-api`](brainfuck-api/) | 8 commands, infinite suffering | Full tool |
-| 004 | Whitespace | [`whitespace-vault`](whitespace-vault/) | Invisible code with spaces and tabs | Full tool |
-| 006 | Befunge | [`befunge-maze`](befunge-maze/) | 2D execution across the screen | Full tool |
-| 007 | LOLCODE | [`lolcode-todo`](lolcode-todo/) | I CAN HAZ productivity | Full tool |
-| 009 | Chef | [`chef-recipe-calc`](chef-recipe-calc/) | Code as a recipe | Full tool |
-| 010 | ArnoldC | [`arnold-motivator`](arnold-motivator/) | Arnold quotes as syntax | Full tool |
-| 034 | Rockstar | [`rockstar-tax`](rockstar-tax/) | Code as rock lyrics | Full tool |
+| # | Language | What makes it strange |
+| :--- | :--- | :--- |
+| 001 | [Malbolge](esolang-zoo/malbolge-impossible-check/) | Almost impossible by design |
+| 002 | [INTERCAL](esolang-zoo/intercal-politeness-check/) | Parody language with mandatory politeness |
+| 003 | [Brainfuck](brainfuck-api/) | 8 commands, infinite suffering |
+| 004 | [Whitespace](whitespace-vault/) | Invisible code with spaces and tabs |
+| 005 | [Piet](esolang-zoo/piet-pixel-art/) | Program as colored image |
+| 006 | [Befunge](befunge-maze/) | 2D execution across the screen |
+| 007 | [LOLCODE](lolcode-todo/) | I CAN HAZ productivity |
+| 008 | [Shakespeare Programming Language](esolang-zoo/shakespeare-drama-validator/) | Code as a stage play |
+| 009 | [Chef](chef-recipe-calc/) | Code as a recipe |
+| 010 | [ArnoldC](arnold-motivator/) | Arnold quotes as syntax |
+| 011 | [Ook!](esolang-zoo/ook-banana-counter/) | Ook. Ook? Ook! |
+| 012 | [Cow](esolang-zoo/cow-moo-ledger/) | MOO-based computation |
+| 013 | [Chicken](esolang-zoo/chicken-counter/) | Basically the word `chicken` |
+| 014 | [Velato](esolang-zoo/velato-score-alert/) | Code as music notation |
+| 015 | [Beatnik](esolang-zoo/beatnik-scrabble-check/) | Scrabble scoring drives execution |
+| 016 | [BQN](esolang-zoo/bqn-array-stats/) | Obscure array-language power |
+| 017 | [GolfScript](esolang-zoo/golfscript-receipt/) | Illegible by code-golf incentive |
+| 018 | [Jelly](esolang-zoo/jelly-byte-gem/) | Extreme code-golf glyphs |
+| 019 | [05AB1E](esolang-zoo/05ab1e-stack-spark/) | Compact until it hurts |
+| 020 | [Pyth](esolang-zoo/pyth-tiny-ledger/) | Mutant Python for golf |
+| 021 | [Brachylog](esolang-zoo/brachylog-logic-golf/) | Logic programming for code golf |
+| 022 | [Vyxal](esolang-zoo/vyxal-mini-mapper/) | Modern code-golf stack magic |
+| 023 | [HQ9+](esolang-zoo/hq9plus-demo/) | Built-in Hello World and friends |
+| 024 | [Glass](esolang-zoo/glass-object-demo/) | Esoteric object orientation |
+| 025 | [FALSE](esolang-zoo/false-stack-calc/) | Ancestor stack-language sharp edges |
 
 </details>
 
 <details>
-<summary>Original zoo artifacts, entries 1-50</summary>
+<summary><strong>026–050</strong> · Combinators, paths &amp; strange machines</summary>
 
-| # | Language | Module | Atrocity | Tier |
-| ---: | ---------- | -------- | ---------- | ------ |
-| 001 | Malbolge | [`malbolge-impossible-check`](esolang-zoo/malbolge-impossible-check/) | Almost impossible by design | Zoo |
-| 002 | INTERCAL | [`intercal-politeness-check`](esolang-zoo/intercal-politeness-check/) | Parody language with mandatory politeness | Zoo |
-| 005 | Piet | [`piet-pixel-art`](esolang-zoo/piet-pixel-art/) | Program as colored image | Zoo |
-| 008 | Shakespeare Programming Language | [`shakespeare-drama-validator`](esolang-zoo/shakespeare-drama-validator/) | Code as a stage play | Zoo |
-| 011 | Ook! | [`ook-banana-counter`](esolang-zoo/ook-banana-counter/) | Ook. Ook? Ook! | Zoo |
-| 012 | Cow | [`cow-moo-ledger`](esolang-zoo/cow-moo-ledger/) | MOO-based computation | Zoo |
-| 013 | Chicken | [`chicken-counter`](esolang-zoo/chicken-counter/) | Basically the word `chicken` | Zoo |
-| 014 | Velato | [`velato-score-alert`](esolang-zoo/velato-score-alert/) | Code as music notation | Zoo |
-| 015 | Beatnik | [`beatnik-scrabble-check`](esolang-zoo/beatnik-scrabble-check/) | Scrabble scoring drives execution | Zoo |
-| 016 | BQN | [`bqn-array-stats`](esolang-zoo/bqn-array-stats/) | Obscure array-language power | Zoo |
-| 017 | GolfScript | [`golfscript-receipt`](esolang-zoo/golfscript-receipt/) | Illegible by code-golf incentive | Zoo |
-| 018 | Jelly | [`jelly-byte-gem`](esolang-zoo/jelly-byte-gem/) | Extreme code-golf glyphs | Zoo |
-| 019 | 05AB1E | [`05ab1e-stack-spark`](esolang-zoo/05ab1e-stack-spark/) | Compact until it hurts | Zoo |
-| 020 | Pyth | [`pyth-tiny-ledger`](esolang-zoo/pyth-tiny-ledger/) | Mutant Python for golf | Zoo |
-| 021 | Brachylog | [`brachylog-logic-golf`](esolang-zoo/brachylog-logic-golf/) | Logic programming for code golf | Zoo |
-| 022 | Vyxal | [`vyxal-mini-mapper`](esolang-zoo/vyxal-mini-mapper/) | Modern code-golf stack magic | Zoo |
-| 023 | HQ9+ | [`hq9plus-demo`](esolang-zoo/hq9plus-demo/) | Built-in Hello World and friends | Zoo |
-| 024 | Glass | [`glass-object-demo`](esolang-zoo/glass-object-demo/) | Esoteric object orientation | Zoo |
-| 025 | FALSE | [`false-stack-calc`](esolang-zoo/false-stack-calc/) | Ancestor stack-language sharp edges | Zoo |
-| 026 | Unlambda | [`unlambda-hello`](esolang-zoo/unlambda-hello/) | Functional, minimal, cruel | Zoo |
-| 027 | Lazy K | [`lazy-k-combinator`](esolang-zoo/lazy-k-combinator/) | Combinatory logic as a lifestyle | Zoo |
-| 028 | SKI combinator calculus | [`ski-combinator-lab`](esolang-zoo/ski-combinator-lab/) | Almost pure math | Zoo |
-| 029 | Thue | [`thue-rewrite-engine`](esolang-zoo/thue-rewrite-engine/) | String rewriting as execution | Zoo |
-| 030 | Underload | [`underload-stack-poem`](esolang-zoo/underload-stack-poem/) | Stack-based and strange | Zoo |
-| 031 | Befunge-98 | [`befunge98-spacewalk`](esolang-zoo/befunge98-spacewalk/) | Befunge with extra chaos | Zoo |
-| 032 | Turing Tarpit | [`turing-tarpit-toggle`](esolang-zoo/turing-tarpit-toggle/) | Too simple to be useful | Zoo |
-| 033 | Taxi | [`taxi-route-planner`](esolang-zoo/taxi-route-planner/) | Code as taxi routes | Zoo |
-| 035 | TrumpScript | [`trumpscript-fake-policy`](esolang-zoo/trumpscript-fake-policy/) | Satirical political syntax | Zoo |
-| 036 | Emojicode | [`emojicode-battle`](esolang-zoo/emojicode-battle/) | Programming with emoji syntax | Zoo |
-| 037 | DreamBerd | [`dreamberd-absurd-config`](esolang-zoo/dreamberd-absurd-config/) | Meme syntax as a stress test | Zoo |
-| 038 | COWSEL | [`cowsel-pasture-signal`](esolang-zoo/cowsel-pasture-signal/) | Obscure cow-universe variant | Zoo |
-| 039 | Whenever | [`whenever-chaos-scheduler`](esolang-zoo/whenever-chaos-scheduler/) | Nondeterministic order | Zoo |
-| 040 | INTERCAL-72 | [`intercal72-history-card`](esolang-zoo/intercal72-history-card/) | Historical INTERCAL flavor | Zoo |
-| 041 | BLC / Binary Lambda Calculus | [`blc-binary-lambda`](esolang-zoo/blc-binary-lambda/) | Lambda calculus in binary | Zoo |
-| 042 | PATH | [`path-route-runner`](esolang-zoo/path-route-runner/) | Execution through paths | Zoo |
-| 043 | Fugue | [`fugue-music-flow`](esolang-zoo/fugue-music-flow/) | Musical code with voices | Zoo |
-| 044 | Hexagony | [`hexagony-grid-demo`](esolang-zoo/hexagony-grid-demo/) | Hexagonal control flow | Zoo |
-| 045 | Labyrinth | [`labyrinth-number-maze`](esolang-zoo/labyrinth-number-maze/) | Maze-shaped execution | Zoo |
-| 046 | Marbelous | [`marbelous-marble-sort`](esolang-zoo/marbelous-marble-sort/) | Marble routing as code | Zoo |
-| 047 | Befunjit | [`befunjit-jit-notes`](esolang-zoo/befunjit-jit-notes/) | Befunge implementation weirdness | Zoo |
-| 048 | Kipple | [`kipple-stack-pantry`](esolang-zoo/kipple-stack-pantry/) | Stack rules with odd storage | Zoo |
-| 049 | Mouse | [`mouse-micro-script`](esolang-zoo/mouse-micro-script/) | Old, small, obscure | Zoo |
-| 050 | Whenever++ | [`whenever-plusplus-chaos`](esolang-zoo/whenever-plusplus-chaos/) | Chaos with a sequel | Zoo |
+| # | Language | What makes it strange |
+| :--- | :--- | :--- |
+| 026 | [Unlambda](esolang-zoo/unlambda-hello/) | Functional, minimal, cruel |
+| 027 | [Lazy K](esolang-zoo/lazy-k-combinator/) | Combinatory logic as a lifestyle |
+| 028 | [SKI combinator calculus](esolang-zoo/ski-combinator-lab/) | Almost pure math |
+| 029 | [Thue](esolang-zoo/thue-rewrite-engine/) | String rewriting as execution |
+| 030 | [Underload](esolang-zoo/underload-stack-poem/) | Stack-based and strange |
+| 031 | [Befunge-98](esolang-zoo/befunge98-spacewalk/) | Befunge with extra chaos |
+| 032 | [Turing Tarpit](esolang-zoo/turing-tarpit-toggle/) | Too simple to be useful |
+| 033 | [Taxi](esolang-zoo/taxi-route-planner/) | Code as taxi routes |
+| 034 | [Rockstar](rockstar-tax/) | Code as rock lyrics |
+| 035 | [TrumpScript](esolang-zoo/trumpscript-fake-policy/) | Satirical political syntax |
+| 036 | [Emojicode](esolang-zoo/emojicode-battle/) | Programming with emoji syntax |
+| 037 | [DreamBerd](esolang-zoo/dreamberd-absurd-config/) | Meme syntax as a stress test |
+| 038 | [COWSEL](esolang-zoo/cowsel-pasture-signal/) | Obscure cow-universe variant |
+| 039 | [Whenever](esolang-zoo/whenever-chaos-scheduler/) | Nondeterministic order |
+| 040 | [INTERCAL-72](esolang-zoo/intercal72-history-card/) | Historical INTERCAL flavor |
+| 041 | [BLC / Binary Lambda Calculus](esolang-zoo/blc-binary-lambda/) | Lambda calculus in binary |
+| 042 | [PATH](esolang-zoo/path-route-runner/) | Execution through paths |
+| 043 | [Fugue](esolang-zoo/fugue-music-flow/) | Musical code with voices |
+| 044 | [Hexagony](esolang-zoo/hexagony-grid-demo/) | Hexagonal control flow |
+| 045 | [Labyrinth](esolang-zoo/labyrinth-number-maze/) | Maze-shaped execution |
+| 046 | [Marbelous](esolang-zoo/marbelous-marble-sort/) | Marble routing as code |
+| 047 | [Befunjit](esolang-zoo/befunjit-jit-notes/) | Befunge implementation weirdness |
+| 048 | [Kipple](esolang-zoo/kipple-stack-pantry/) | Stack rules with odd storage |
+| 049 | [Mouse](esolang-zoo/mouse-micro-script/) | Old, small, obscure |
+| 050 | [Whenever++](esolang-zoo/whenever-plusplus-chaos/) | Chaos with a sequel |
 
 </details>
 
 <details>
-<summary>Expansion artifacts and reused coverage, entries 51-150</summary>
+<summary><strong>051–075</strong> · JavaScript tricks &amp; alternative syntax</summary>
 
-| # | Language | Module | Atrocity | Tier |
-| ---: | ---------- | -------- | ---------- | ------ |
-| 051 | JSFuck | [`jsfuck-symbol-spell`](esolang-zoo/jsfuck-symbol-spell/) | JavaScript using only `[]()+!` for maximum spite. | Zoo |
-| 052 | JS-NoAlnum | [`js-noalnum-escape-hatch`](esolang-zoo/js-noalnum-escape-hatch/) | JavaScript notation that avoids letters and numbers. | Zoo |
-| 053 | JScrewIt | [`jscrewit-encoder-note`](esolang-zoo/jscrewit-encoder-note/) | A tuned JSFuck-family encoder artifact. | Zoo |
-| 054 | Brain-Flak | [`brain-flak-bracket-balance`](esolang-zoo/brain-flak-bracket-balance/) | Bracket-only stack gymnastics with pain included. | Zoo |
-| 055 | Brain-Flueue | [`brain-flueue-queue-loop`](esolang-zoo/brain-flueue-queue-loop/) | Brainfuck energy routed through a queue instead of a tape. | Zoo |
-| 056 | Brainfork | [`brainfork-parallel-split`](esolang-zoo/brainfork-parallel-split/) | Brainfuck with a process fork, because one pointer was too merciful. | Zoo |
-| 057 | Brainloller | [`brainloller-color-path`](esolang-zoo/brainloller-color-path/) | Brainfuck hidden behind colored image directions. | Zoo |
-| 058 | Braincopter | [`braincopter-pixel-rotor`](esolang-zoo/braincopter-pixel-rotor/) | Brainfuck encoded by pixel color math. | Zoo |
-| 059 | Ook? Ook! | [`ook-question-banana-signal`](esolang-zoo/ook-question-banana-signal/) | An Ook-family punctuation dialect for advanced banana accounting. | Zoo |
-| 060 | DerpPlusPlus | [`derpplusplus-meme-counter`](esolang-zoo/derpplusplus-meme-counter/) | Meme syntax with a deliberately derpy control surface. | Zoo |
-| 061 | LOLCODE 1337 | [`lolcode-1337-legacy-meme`](esolang-zoo/lolcode-1337-legacy-meme/) | LOLCODE turned toward old-internet leetspeak. | Zoo |
-| 062 | Dogescript | [`dogescript-wow-counter`](esolang-zoo/dogescript-wow-counter/) | Code in such syntax, much meme, very executable-ish. | Zoo |
-| 063 | Dogeon | [`dogeon-dungeon-meme`](esolang-zoo/dogeon-dungeon-meme/) | A Doge-lineage meme artifact with dungeon flavor. | Zoo |
-| 064 | Keg | [`keg-stack-tap`](esolang-zoo/keg-stack-tap/) | A terse stack/code-golf artifact named like a barrel. | Zoo |
-| 065 | Actually | [`actually-golf-trap`](esolang-zoo/actually-golf-trap/) | A code-golf language artifact with tiny trapdoor energy. | Zoo |
-| 066 | Seriously | [`seriously-not-serious`](esolang-zoo/seriously-not-serious/) | A language whose name overpromises calm. | Zoo |
-| 067 | Stuck | [`stuck-stack-lock`](esolang-zoo/stuck-stack-lock/) | Stack-based code that advertises the emotional outcome. | Zoo |
-| 068 | Retina | [`retina-regex-ledger`](esolang-zoo/retina-regex-ledger/) | Regex replacement as a programming model. | Zoo |
-| 069 | /// | [`slash-substitution-rules`](esolang-zoo/slash-substitution-rules/) | Text substitution stripped down until only slashes remain. | Zoo |
-| 070 | 2L | [`twol-two-dimensional-pin`](esolang-zoo/twol-two-dimensional-pin/) | A cruel minimal 2D execution artifact. | Zoo |
-| 071 | 4D | [`fourd-hypergrid-note`](esolang-zoo/fourd-hypergrid-note/) | Because two dimensions apparently lacked suffering. | Zoo |
-| 072 | Alice | [`alice-adventure-grid`](esolang-zoo/alice-adventure-grid/) | A 2D adventure-flavored source artifact. | Zoo |
-| 073 | Balsam | [`balsam-odd-runner`](esolang-zoo/balsam-odd-runner/) | An obscure esolang sketch with strange execution notes. | Zoo |
-| 074 | BlooP | [`bloop-bounded-loop`](esolang-zoo/bloop-bounded-loop/) | A bounded-loop theoretical language artifact. | Zoo |
-| 075 | FlooP | [`floop-unbounded-loop`](esolang-zoo/floop-unbounded-loop/) | BlooP with more power and fewer guard rails. | Zoo |
-| 076 | FRACTRAN | [`fractran-prime-fractions`](esolang-zoo/fractran-prime-fractions/) | John Conway style computation as fractions. | Zoo |
-| 077 | BitBitJump | [`bitbitjump-leap-table`](esolang-zoo/bitbitjump-leap-table/) | Everything is bits and jumps. | Zoo |
-| 078 | OISC | [`oisc-one-instruction-card`](esolang-zoo/oisc-one-instruction-card/) | A one-instruction computer note for the tarpit shelf. | Zoo |
-| 079 | Subleq | [`subleq-countdown`](esolang-zoo/subleq-countdown/) | Subtract and branch if less than or equal to zero. | Zoo |
-| 080 | Movfuscator | [`movfuscator-mov-only-note`](esolang-zoo/movfuscator-mov-only-note/) | C compiled down to a universe of `mov`. | Zoo |
-| 081 | Minsky Machine | [`minsky-register-machine`](esolang-zoo/minsky-register-machine/) | Minimal register-machine computation. | Zoo |
-| 082 | Rule 110 | [`rule110-cellular-strip`](esolang-zoo/rule110-cellular-strip/) | A Turing-complete cellular automaton strip. | Zoo |
-| 083 | Langton's Ant | [`langtons-ant-turn-table`](esolang-zoo/langtons-ant-turn-table/) | A tiny ant walk that grows into computation. | Zoo |
-| 084 | Wireworld | [`wireworld-circuit-spark`](esolang-zoo/wireworld-circuit-spark/) | Cellular automata circuits in text form. | Zoo |
-| 085 | Orca | [`orca-music-grid`](esolang-zoo/orca-music-grid/) | A visual 2D grid language for generative music. | Zoo |
-| 086 | Elektra | [`elektra-circuit-flow`](esolang-zoo/elektra-circuit-flow/) | A 2D circuit-flavored esolang artifact. | Zoo |
-| 087 | Aheui | [`aheui-hangul-stack`](esolang-zoo/aheui-hangul-stack/) | A Hangul-based esolang represented with romanized stack notes. | Zoo |
-| 088 | Bongard-LOGO | [`bongard-logo-shape-test`](esolang-zoo/bongard-logo-shape-test/) | LOGO-style visual reasoning inspired by Bongard problems. | Zoo |
-| 089 | FALSEScript | [`falsescript-stack-parody`](esolang-zoo/falsescript-stack-parody/) | A FALSE-like stack parody artifact. | Zoo |
-| 090 | Muriel | [`muriel-self-modifying-card`](esolang-zoo/muriel-self-modifying-card/) | Self-modification as the main event. | Zoo |
-| 091 | SNUSP | [`snusp-path-runner`](esolang-zoo/snusp-path-runner/) | A 2D Brainfuck-descended path language. | Zoo |
-| 092 | Modular SNUSP | [`modular-snusp-subroutine`](esolang-zoo/modular-snusp-subroutine/) | SNUSP with subroutines and extra routing chaos. | Zoo |
-| 093 | Wierd | [`wierd-wire-path`](esolang-zoo/wierd-wire-path/) | A wire/path style 2D esolang artifact. | Zoo |
-| 094 | Rail | [`rail-track-switch`](esolang-zoo/rail-track-switch/) | Code shaped like a rail track. | Zoo |
-| 095 | Railroad | [`railroad-flow-line`](esolang-zoo/railroad-flow-line/) | Another railway-flow source artifact. | Zoo |
-| 096 | Befunge with Funge-Space | [`befunge98-spacewalk`](esolang-zoo/befunge98-spacewalk/) | Already covered by the Befunge-98 spacewalk artifact, which uses Funge-Space semantics. | Reused |
-| 097 | Trefunge | [`trefunge-cube-walk`](esolang-zoo/trefunge-cube-walk/) | Funge-style execution in three dimensions. | Zoo |
-| 098 | Unefunge | [`unefunge-line-walk`](esolang-zoo/unefunge-line-walk/) | The one-dimensional member of the Funge family. | Zoo |
-| 099 | Funge-98 | [`funge98-spec-card`](esolang-zoo/funge98-spec-card/) | The expanded Funge specification as a compact note. | Zoo |
-| 100 | Fungot | [`fungot-funge-bot`](esolang-zoo/fungot-funge-bot/) | A bot-language artifact inspired by the Funge ecosystem. | Zoo |
-| 101 | FlogScript | [`flogscript-logic-stack`](esolang-zoo/flogscript-logic-stack/) | Obscure logic/stack/code-golf flavor in miniature. | Zoo |
-| 102 | Whenever | [`whenever-chaos-scheduler`](esolang-zoo/whenever-chaos-scheduler/) | Already covered by the existing Whenever scheduler artifact. | Reused |
-| 103 | Lazy Bird | [`lazy-bird-combinator`](esolang-zoo/lazy-bird-combinator/) | Combinatory logic named through birds. | Zoo |
-| 104 | Iota | [`iota-combinator-seed`](esolang-zoo/iota-combinator-seed/) | A minimal combinator language seed. | Zoo |
-| 105 | Jot | [`jot-bit-combinator`](esolang-zoo/jot-bit-combinator/) | A smaller binary-ish cousin of Iota. | Zoo |
-| 106 | Barker's Lambda Calculus | [`barkers-lambda-calculus-note`](esolang-zoo/barkers-lambda-calculus-note/) | Lambda calculus pushed toward the strange shelf. | Zoo |
-| 107 | Omam | [`omam-minimal-rule`](esolang-zoo/omam-minimal-rule/) | An obscure minimalist rules artifact. | Zoo |
-| 108 | Nhohnhehr | [`nhohnhehr-encoding-bug`](esolang-zoo/nhohnhehr-encoding-bug/) | A name that already feels like an encoding failure. | Zoo |
-| 109 | Noit o' mnain worb | [`noit-o-mnain-worb-reversal`](esolang-zoo/noit-o-mnain-worb-reversal/) | A reversed-looking phrase turned into source texture. | Zoo |
-| 110 | Qdeql | [`qdeql-queue-dance`](esolang-zoo/qdeql-queue-dance/) | A queue-like stack-adjacent oddity. | Zoo |
-| 111 | Emmental | [`emmental-self-modifying-cheese`](esolang-zoo/emmental-self-modifying-cheese/) | Self-modifying code named like cheese. | Zoo |
-| 112 | PATH | [`path-route-runner`](esolang-zoo/path-route-runner/) | Already covered by the existing PATH route runner artifact. | Reused |
-| 113 | Befunge++ | [`befunge-plusplus-grid`](esolang-zoo/befunge-plusplus-grid/) | Befunge with sequel energy. | Zoo |
-| 114 | Befreak | [`befreak-grid-weirdness`](esolang-zoo/befreak-grid-weirdness/) | A weird Befunge-family variation artifact. | Zoo |
-| 115 | Orthogonal | [`orthogonal-direction-grid`](esolang-zoo/orthogonal-direction-grid/) | 2D code oriented around hard directional turns. | Zoo |
-| 116 | Cardinal | [`cardinal-multipointer-grid`](esolang-zoo/cardinal-multipointer-grid/) | A 2D language sketch with multiple instruction pointers. | Zoo |
-| 117 | Befunjit | [`befunjit-jit-notes`](esolang-zoo/befunjit-jit-notes/) | Already covered by the existing Befunjit notes artifact. | Reused |
-| 118 | AsciiDots | [`asciidots-dot-flow`](esolang-zoo/asciidots-dot-flow/) | Visual programming with ASCII-style dots and paths. | Zoo |
-| 119 | Deadfish | [`deadfish-accumulator`](esolang-zoo/deadfish-accumulator/) | A tiny accumulator language with four commands. | Zoo |
-| 120 | Deadfish~ | [`deadfish-tilde-variant`](esolang-zoo/deadfish-tilde-variant/) | Deadfish with another unnecessary variant marker. | Zoo |
-| 121 | Deadfish x | [`deadfish-x-dlc`](esolang-zoo/deadfish-x-dlc/) | Deadfish wearing expansion-pack syntax. | Zoo |
-| 122 | Fish / ><> | [`fish-swim-stack`](esolang-zoo/fish-swim-stack/) | A 2D stack language with a swimming instruction pointer. | Zoo |
-| 123 | ><> | [`fish-swim-stack`](esolang-zoo/fish-swim-stack/) | Alias of Fish; covered by the new Fish / ><> module. | Reused |
-| 124 | Minnow | [`minnow-small-fish`](esolang-zoo/minnow-small-fish/) | A smaller Fish-family descendant. | Zoo |
-| 125 | Shifty | [`shifty-bit-drift`](esolang-zoo/shifty-bit-drift/) | A language built around shifts and movement. | Zoo |
-| 126 | BitChanger | [`bitchanger-bit-flip`](esolang-zoo/bitchanger-bit-flip/) | Bit manipulation as a whole lifestyle. | Zoo |
-| 127 | Bitwise Cyclic Tag | [`bitwise-cyclic-tag-rules`](esolang-zoo/bitwise-cyclic-tag-rules/) | Binary cyclic tag computation. | Zoo |
-| 128 | Cyclic Tag | [`cyclic-tag-rotation`](esolang-zoo/cyclic-tag-rotation/) | A cyclic tag-system note for theoretical computation. | Zoo |
-| 129 | Tag system | [`tag-system-rewrite`](esolang-zoo/tag-system-rewrite/) | Rewriting rules as programming. | Zoo |
-| 130 | Thutu | [`thutu-rewrite-rules`](esolang-zoo/thutu-rewrite-rules/) | A substitution/rewrite esolang artifact. | Zoo |
-| 131 | AlphaBeta | [`alphabeta-symbol-game`](esolang-zoo/alphabeta-symbol-game/) | A simple name wrapped around less-simple rules. | Zoo |
-| 132 | Bitch | [`bitch-edgy-stack`](esolang-zoo/bitch-edgy-stack/) | An edgy-named stack artifact kept as catalog coverage. | Zoo |
-| 133 | BitchX | [`bitchx-edgier-stack`](esolang-zoo/bitchx-edgier-stack/) | A more cursed variant name for the same harsh corner. | Zoo |
-| 134 | Blargh! | [`blargh-noise-program`](esolang-zoo/blargh-noise-program/) | A language name that documents the developer experience. | Zoo |
-| 135 | Bork | [`bork-meme-script`](esolang-zoo/bork-meme-script/) | A meme-language artifact in bork syntax. | Zoo |
-| 136 | Brachylog v2 | [`brachylog-logic-golf`](esolang-zoo/brachylog-logic-golf/) | Covered by the existing Brachylog logic-golf module to avoid a version-only duplicate. | Reused |
-| 137 | CJam | [`cjam-stack-golf`](esolang-zoo/cjam-stack-golf/) | A stack-based code-golf cousin of GolfScript. | Zoo |
-| 138 | Charcoal | [`charcoal-ascii-banner`](esolang-zoo/charcoal-ascii-banner/) | Code golf focused on ASCII/text art. | Zoo |
-| 139 | Canvas | [`canvas-text-golf`](esolang-zoo/canvas-text-golf/) | A golfing language for compact text and art output. | Zoo |
-| 140 | SOGL | [`sogl-string-art`](esolang-zoo/sogl-string-art/) | String and ASCII-oriented golf. | Zoo |
-| 141 | Stax | [`stax-compressed-stack`](esolang-zoo/stax-compressed-stack/) | Code golf with compression and stack semantics. | Zoo |
-| 142 | Japt | [`japt-compressed-js`](esolang-zoo/japt-compressed-js/) | JavaScript compressed until it starts looking like noise. | Zoo |
-| 143 | Husk | [`husk-functional-golf`](esolang-zoo/husk-functional-golf/) | Functional code golf with dense glyphs. | Zoo |
-| 144 | Gaia | [`gaia-golf-symbols`](esolang-zoo/gaia-golf-symbols/) | Symbol-heavy golf syntax in a tiny artifact. | Zoo |
-| 145 | Neim | [`neim-obscure-golf`](esolang-zoo/neim-obscure-golf/) | An obscure code-golf language note. | Zoo |
-| 146 | MATL | [`matl-matrix-golf`](esolang-zoo/matl-matrix-golf/) | MATLAB-flavored code golf. | Zoo |
-| 147 | Ohm | [`ohm-physics-golf`](esolang-zoo/ohm-physics-golf/) | A compact golf artifact named after physics. | Zoo |
-| 148 | Pip | [`pip-minimal-golf`](esolang-zoo/pip-minimal-golf/) | A minimal golfing language artifact. | Zoo |
-| 149 | Add++ | [`addplusplus-command-golf`](esolang-zoo/addplusplus-command-golf/) | Compact command golf with increment branding. | Zoo |
-| 150 | Funky | [`funky-functional-golf`](esolang-zoo/funky-functional-golf/) | A functional/golf artifact for the final expansion slot. | Zoo |
+| # | Language | What makes it strange |
+| :--- | :--- | :--- |
+| 051 | [JSFuck](esolang-zoo/jsfuck-symbol-spell/) | JavaScript using only `[]()+!` for maximum spite. |
+| 052 | [JS-NoAlnum](esolang-zoo/js-noalnum-escape-hatch/) | JavaScript notation that avoids letters and numbers. |
+| 053 | [JScrewIt](esolang-zoo/jscrewit-encoder-note/) | A tuned JSFuck-family encoder artifact. |
+| 054 | [Brain-Flak](esolang-zoo/brain-flak-bracket-balance/) | Bracket-only stack gymnastics with pain included. |
+| 055 | [Brain-Flueue](esolang-zoo/brain-flueue-queue-loop/) | Brainfuck energy routed through a queue instead of a tape. |
+| 056 | [Brainfork](esolang-zoo/brainfork-parallel-split/) | Brainfuck with a process fork, because one pointer was too merciful. |
+| 057 | [Brainloller](esolang-zoo/brainloller-color-path/) | Brainfuck hidden behind colored image directions. |
+| 058 | [Braincopter](esolang-zoo/braincopter-pixel-rotor/) | Brainfuck encoded by pixel color math. |
+| 059 | [Ook? Ook!](esolang-zoo/ook-question-banana-signal/) | An Ook-family punctuation dialect for advanced banana accounting. |
+| 060 | [DerpPlusPlus](esolang-zoo/derpplusplus-meme-counter/) | Meme syntax with a deliberately derpy control surface. |
+| 061 | [LOLCODE 1337](esolang-zoo/lolcode-1337-legacy-meme/) | LOLCODE turned toward old-internet leetspeak. |
+| 062 | [Dogescript](esolang-zoo/dogescript-wow-counter/) | Code in such syntax, much meme, very executable-ish. |
+| 063 | [Dogeon](esolang-zoo/dogeon-dungeon-meme/) | A Doge-lineage meme artifact with dungeon flavor. |
+| 064 | [Keg](esolang-zoo/keg-stack-tap/) | A terse stack/code-golf artifact named like a barrel. |
+| 065 | [Actually](esolang-zoo/actually-golf-trap/) | A code-golf language artifact with tiny trapdoor energy. |
+| 066 | [Seriously](esolang-zoo/seriously-not-serious/) | A language whose name overpromises calm. |
+| 067 | [Stuck](esolang-zoo/stuck-stack-lock/) | Stack-based code that advertises the emotional outcome. |
+| 068 | [Retina](esolang-zoo/retina-regex-ledger/) | Regex replacement as a programming model. |
+| 069 | [///](esolang-zoo/slash-substitution-rules/) | Text substitution stripped down until only slashes remain. |
+| 070 | [2L](esolang-zoo/twol-two-dimensional-pin/) | A cruel minimal 2D execution artifact. |
+| 071 | [4D](esolang-zoo/fourd-hypergrid-note/) | Because two dimensions apparently lacked suffering. |
+| 072 | [Alice](esolang-zoo/alice-adventure-grid/) | A 2D adventure-flavored source artifact. |
+| 073 | [Balsam](esolang-zoo/balsam-odd-runner/) | An obscure esolang sketch with strange execution notes. |
+| 074 | [BlooP](esolang-zoo/bloop-bounded-loop/) | A bounded-loop theoretical language artifact. |
+| 075 | [FlooP](esolang-zoo/floop-unbounded-loop/) | BlooP with more power and fewer guard rails. |
 
 </details>
 
-## Gallery
+<details>
+<summary><strong>076–100</strong> · Automata, circuits &amp; spatial code</summary>
 
-| Brainfuck API | LOLCODE Todo | Rockstar Tax |
-|---------------|--------------|--------------|
-| <img src="assets/screenshot-api.svg" alt="Brainfuck API terminal screenshot" width="260"> | <img src="assets/screenshot-todo.svg" alt="LOLCODE Todo terminal screenshot" width="260"> | <img src="assets/screenshot-tax.svg" alt="Rockstar Tax terminal screenshot" width="260"> |
+| # | Language | What makes it strange |
+| :--- | :--- | :--- |
+| 076 | [FRACTRAN](esolang-zoo/fractran-prime-fractions/) | John Conway style computation as fractions. |
+| 077 | [BitBitJump](esolang-zoo/bitbitjump-leap-table/) | Everything is bits and jumps. |
+| 078 | [OISC](esolang-zoo/oisc-one-instruction-card/) | A one-instruction computer note for the tarpit shelf. |
+| 079 | [Subleq](esolang-zoo/subleq-countdown/) | Subtract and branch if less than or equal to zero. |
+| 080 | [Movfuscator](esolang-zoo/movfuscator-mov-only-note/) | C compiled down to a universe of `mov`. |
+| 081 | [Minsky Machine](esolang-zoo/minsky-register-machine/) | Minimal register-machine computation. |
+| 082 | [Rule 110](esolang-zoo/rule110-cellular-strip/) | A Turing-complete cellular automaton strip. |
+| 083 | [Langton's Ant](esolang-zoo/langtons-ant-turn-table/) | A tiny ant walk that grows into computation. |
+| 084 | [Wireworld](esolang-zoo/wireworld-circuit-spark/) | Cellular automata circuits in text form. |
+| 085 | [Orca](esolang-zoo/orca-music-grid/) | A visual 2D grid language for generative music. |
+| 086 | [Elektra](esolang-zoo/elektra-circuit-flow/) | A 2D circuit-flavored esolang artifact. |
+| 087 | [Aheui](esolang-zoo/aheui-hangul-stack/) | A Hangul-based esolang represented with romanized stack notes. |
+| 088 | [Bongard-LOGO](esolang-zoo/bongard-logo-shape-test/) | LOGO-style visual reasoning inspired by Bongard problems. |
+| 089 | [FALSEScript](esolang-zoo/falsescript-stack-parody/) | A FALSE-like stack parody artifact. |
+| 090 | [Muriel](esolang-zoo/muriel-self-modifying-card/) | Self-modification as the main event. |
+| 091 | [SNUSP](esolang-zoo/snusp-path-runner/) | A 2D Brainfuck-descended path language. |
+| 092 | [Modular SNUSP](esolang-zoo/modular-snusp-subroutine/) | SNUSP with subroutines and extra routing chaos. |
+| 093 | [Wierd](esolang-zoo/wierd-wire-path/) | A wire/path style 2D esolang artifact. |
+| 094 | [Rail](esolang-zoo/rail-track-switch/) | Code shaped like a rail track. |
+| 095 | [Railroad](esolang-zoo/railroad-flow-line/) | Another railway-flow source artifact. |
+| 096 | [Befunge with Funge-Space](esolang-zoo/befunge98-spacewalk/) ↗ | Already covered by the Befunge-98 spacewalk artifact, which uses Funge-Space semantics. |
+| 097 | [Trefunge](esolang-zoo/trefunge-cube-walk/) | Funge-style execution in three dimensions. |
+| 098 | [Unefunge](esolang-zoo/unefunge-line-walk/) | The one-dimensional member of the Funge family. |
+| 099 | [Funge-98](esolang-zoo/funge98-spec-card/) | The expanded Funge specification as a compact note. |
+| 100 | [Fungot](esolang-zoo/fungot-funge-bot/) | A bot-language artifact inspired by the Funge ecosystem. |
 
-| Asset | Purpose |
-|-------|---------|
-| [`assets/esoteric-gear-logo.gif`](assets/esoteric-gear-logo.gif) | Animated raster gear logo used as the main README image. |
-| [`assets/esoteric-gear-logo.png`](assets/esoteric-gear-logo.png) | Static source frame for the animated gear logo. |
-| [`assets/banner.svg`](assets/banner.svg) | Original wide GitHub banner. |
-| [`assets/logo.svg`](assets/logo.svg) | Dev skull logo with keyboard and glitch styling. |
-| [`assets/language-wall.svg`](assets/language-wall.svg) | Compact visual wall for the first 15 practical languages. |
-| [`assets/esolang-periodic-table.svg`](assets/esolang-periodic-table.svg) | Original 50-language poster kept as a shareable asset, not embedded inline. |
+</details>
 
-## Project Structure
+<details>
+<summary><strong>101–125</strong> · Combinators, queues &amp; the Fish family</summary>
+
+| # | Language | What makes it strange |
+| :--- | :--- | :--- |
+| 101 | [FlogScript](esolang-zoo/flogscript-logic-stack/) | Obscure logic/stack/code-golf flavor in miniature. |
+| 102 | [Whenever](esolang-zoo/whenever-chaos-scheduler/) ↗ | Already covered by the existing Whenever scheduler artifact. |
+| 103 | [Lazy Bird](esolang-zoo/lazy-bird-combinator/) | Combinatory logic named through birds. |
+| 104 | [Iota](esolang-zoo/iota-combinator-seed/) | A minimal combinator language seed. |
+| 105 | [Jot](esolang-zoo/jot-bit-combinator/) | A smaller binary-ish cousin of Iota. |
+| 106 | [Barker's Lambda Calculus](esolang-zoo/barkers-lambda-calculus-note/) | Lambda calculus pushed toward the strange shelf. |
+| 107 | [Omam](esolang-zoo/omam-minimal-rule/) | An obscure minimalist rules artifact. |
+| 108 | [Nhohnhehr](esolang-zoo/nhohnhehr-encoding-bug/) | A name that already feels like an encoding failure. |
+| 109 | [Noit o' mnain worb](esolang-zoo/noit-o-mnain-worb-reversal/) | A reversed-looking phrase turned into source texture. |
+| 110 | [Qdeql](esolang-zoo/qdeql-queue-dance/) | A queue-like stack-adjacent oddity. |
+| 111 | [Emmental](esolang-zoo/emmental-self-modifying-cheese/) | Self-modifying code named like cheese. |
+| 112 | [PATH](esolang-zoo/path-route-runner/) ↗ | Already covered by the existing PATH route runner artifact. |
+| 113 | [Befunge++](esolang-zoo/befunge-plusplus-grid/) | Befunge with sequel energy. |
+| 114 | [Befreak](esolang-zoo/befreak-grid-weirdness/) | A weird Befunge-family variation artifact. |
+| 115 | [Orthogonal](esolang-zoo/orthogonal-direction-grid/) | 2D code oriented around hard directional turns. |
+| 116 | [Cardinal](esolang-zoo/cardinal-multipointer-grid/) | A 2D language sketch with multiple instruction pointers. |
+| 117 | [Befunjit](esolang-zoo/befunjit-jit-notes/) ↗ | Already covered by the existing Befunjit notes artifact. |
+| 118 | [AsciiDots](esolang-zoo/asciidots-dot-flow/) | Visual programming with ASCII-style dots and paths. |
+| 119 | [Deadfish](esolang-zoo/deadfish-accumulator/) | A tiny accumulator language with four commands. |
+| 120 | [Deadfish~](esolang-zoo/deadfish-tilde-variant/) | Deadfish with another unnecessary variant marker. |
+| 121 | [Deadfish x](esolang-zoo/deadfish-x-dlc/) | Deadfish wearing expansion-pack syntax. |
+| 122 | [Fish / &gt;&lt;&gt;](esolang-zoo/fish-swim-stack/) | A 2D stack language with a swimming instruction pointer. |
+| 123 | [&gt;&lt;&gt;](esolang-zoo/fish-swim-stack/) ↗ | Alias of Fish; covered by the new Fish / ><> module. |
+| 124 | [Minnow](esolang-zoo/minnow-small-fish/) | A smaller Fish-family descendant. |
+| 125 | [Shifty](esolang-zoo/shifty-bit-drift/) | A language built around shifts and movement. |
+
+</details>
+
+<details>
+<summary><strong>126–150</strong> · Rewriting systems &amp; code golf</summary>
+
+| # | Language | What makes it strange |
+| :--- | :--- | :--- |
+| 126 | [BitChanger](esolang-zoo/bitchanger-bit-flip/) | Bit manipulation as a whole lifestyle. |
+| 127 | [Bitwise Cyclic Tag](esolang-zoo/bitwise-cyclic-tag-rules/) | Binary cyclic tag computation. |
+| 128 | [Cyclic Tag](esolang-zoo/cyclic-tag-rotation/) | A cyclic tag-system note for theoretical computation. |
+| 129 | [Tag system](esolang-zoo/tag-system-rewrite/) | Rewriting rules as programming. |
+| 130 | [Thutu](esolang-zoo/thutu-rewrite-rules/) | A substitution/rewrite esolang artifact. |
+| 131 | [AlphaBeta](esolang-zoo/alphabeta-symbol-game/) | A simple name wrapped around less-simple rules. |
+| 132 | [Bitch](esolang-zoo/bitch-edgy-stack/) | An edgy-named stack artifact kept as catalog coverage. |
+| 133 | [BitchX](esolang-zoo/bitchx-edgier-stack/) | A more cursed variant name for the same harsh corner. |
+| 134 | [Blargh!](esolang-zoo/blargh-noise-program/) | A language name that documents the developer experience. |
+| 135 | [Bork](esolang-zoo/bork-meme-script/) | A meme-language artifact in bork syntax. |
+| 136 | [Brachylog v2](esolang-zoo/brachylog-logic-golf/) ↗ | Covered by the existing Brachylog logic-golf module to avoid a version-only duplicate. |
+| 137 | [CJam](esolang-zoo/cjam-stack-golf/) | A stack-based code-golf cousin of GolfScript. |
+| 138 | [Charcoal](esolang-zoo/charcoal-ascii-banner/) | Code golf focused on ASCII/text art. |
+| 139 | [Canvas](esolang-zoo/canvas-text-golf/) | A golfing language for compact text and art output. |
+| 140 | [SOGL](esolang-zoo/sogl-string-art/) | String and ASCII-oriented golf. |
+| 141 | [Stax](esolang-zoo/stax-compressed-stack/) | Code golf with compression and stack semantics. |
+| 142 | [Japt](esolang-zoo/japt-compressed-js/) | JavaScript compressed until it starts looking like noise. |
+| 143 | [Husk](esolang-zoo/husk-functional-golf/) | Functional code golf with dense glyphs. |
+| 144 | [Gaia](esolang-zoo/gaia-golf-symbols/) | Symbol-heavy golf syntax in a tiny artifact. |
+| 145 | [Neim](esolang-zoo/neim-obscure-golf/) | An obscure code-golf language note. |
+| 146 | [MATL](esolang-zoo/matl-matrix-golf/) | MATLAB-flavored code golf. |
+| 147 | [Ohm](esolang-zoo/ohm-physics-golf/) | A compact golf artifact named after physics. |
+| 148 | [Pip](esolang-zoo/pip-minimal-golf/) | A minimal golfing language artifact. |
+| 149 | [Add++](esolang-zoo/addplusplus-command-golf/) | Compact command golf with increment branding. |
+| 150 | [Funky](esolang-zoo/funky-functional-golf/) | A functional/golf artifact for the final expansion slot. |
+
+</details>
+
+## Inside the Machine
+
+<p align="center">
+  <img src="assets/esoteric-gear-logo.gif" alt="An animated mechanical gear with programming-language plates and a glowing terminal at its center." width="300">
+</p>
+
+<p align="center"><sub>Different languages. Different rules. The same urge to build something.</sub></p>
+
+<details>
+<summary><strong>Open the visual archive</strong> · terminal illustrations &amp; the original poster</summary>
+
+These are illustrated examples of the tools' terminal output.
+
+### Brainfuck API
+
+<img src="assets/screenshot-api.svg" alt="Illustrated Brainfuck API output for hello, health and version." width="680">
+
+### LOLCODE Todo
+
+<img src="assets/screenshot-todo.svg" alt="Illustrated LOLCODE todo command output." width="680">
+
+### Rockstar Tax
+
+<img src="assets/screenshot-tax.svg" alt="Illustrated Rockstar salary calculation output." width="680">
+
+[View the original 50-language poster](assets/esolang-periodic-table.svg) · [Static gear artwork](assets/esoteric-gear-logo.png)
+
+</details>
+
+## A Few Good Questions
+
+<details>
+<summary><strong>Does every demo execute the original esoteric language?</strong></summary>
+
+The Brainfuck module includes a local interpreter that executes its `.bf` programs. The other portable demos implement the behavior in Python and keep the corresponding esoteric source as an artifact. The native tools use their own compilers or interpreters; the zoo documents individual exhibit requirements.
+
+</details>
+
+<details>
+<summary><strong>Why 150 entries but 151 module folders?</strong></summary>
+
+There are **14 top-level tool modules** and **137 zoo exhibits**, for **151 module folders**. The 150-entry challenge catalog includes seven of the top-level tools and six entries that reuse an existing module. The remaining seven top-level tools are practical or classic-language extras outside that catalog.
+
+</details>
+
+<details>
+<summary><strong>Are all the languages esolangs?</strong></summary>
+
+The suite mixes esoteric languages with practical and classic-language detours such as COBOL, Fortran, Prolog, Forth, Lua, Haskell and Nim. The tools table labels these separately so you can choose the runtime you want to explore.
+
+</details>
+
+<details>
+<summary><strong>How is the repository organized?</strong></summary>
 
 ```text
-.
-|-- assets/
-|   |-- esoteric-gear-logo.gif
-|   |-- esoteric-gear-logo.png
-|   `-- *.svg
-|-- docs/
-|-- esolang-zoo/
-|   |-- README.md
-|   `-- 137 source-artifact modules
-|-- brainfuck-api/
-|-- lolcode-todo/
-|-- rockstar-tax/
-|-- whitespace-vault/
-|-- chef-recipe-calc/
-|-- befunge-maze/
-|-- arnold-motivator/
-|-- prolog-detective/
-|-- cobol-payroll/
-|-- fortran-weather/
-|-- forth-stack-game/
-|-- lua-rpg-engine/
-|-- haskell-budget/
-|-- nim-fastgrep/
-|-- README.md
-|-- LICENSE
-`-- .gitignore
+Esoteric-Suite/
+├── README.md          # Tour, tools and complete 150-entry index
+├── <tool>/            # 14 tool modules, each with a local README
+├── esolang-zoo/       # Catalog + 137 source-artifact exhibits
+├── assets/            # Covers, animated identity and illustrations
+├── docs/              # Architecture notes and release history
+└── LICENSE            # MIT
 ```
 
-## Language Families
+Use this README for the tour, [the zoo catalog](esolang-zoo/README.md) for exhibit browsing, and each module's README for its files and run instructions.
 
-| Family | Languages |
-|--------|-----------|
-| Classic esolangs | Brainfuck, INTERCAL, Malbolge, Befunge, Whitespace, Piet, FALSE, Thue, Unlambda |
-| Meme syntax | LOLCODE, ArnoldC, Rockstar, TrumpScript, DreamBerd, Emojicode, Dogescript, Bork |
-| Code golf | GolfScript, Jelly, 05AB1E, Pyth, Brachylog, Vyxal, CJam, Charcoal, Stax, Japt, Husk, MATL |
-| Visual and spatial | Piet, Hexagony, Labyrinth, Marbelous, PATH, Befunge-98, Trefunge, SNUSP, Rail, AsciiDots |
-| Theory and automata | FRACTRAN, Subleq, OISC, Minsky Machine, Rule 110, Cyclic Tag, Tag system |
-| Stack and combinator logic | Forth, Underload, Kipple, Lazy K, SKI, Iota, Jot, Lazy Bird, BLC |
-| Legacy and practical extras | COBOL, Fortran, Prolog, Lua, Haskell, Nim, Python |
+</details>
 
-## Roadmap
+## What Comes Next
 
-- [x] Original 4 cursed tools
-- [x] 10-module expansion pack
-- [x] 50-language esolang challenge coverage
-- [x] 150-language expansion coverage without duplicate modules
-- [x] Animated raster gear identity for the root README
-- [ ] Add CI smoke checks for Python wrappers
-- [ ] Add GitHub Pages gallery
-- [ ] Promote selected zoo artifacts into runnable tools
-- [ ] Add more terminal screenshots for the zoo
-
-## FAQ
-
-**Why are there many READMEs inside `esolang-zoo/`?**  
-Because each language needs a direct shareable landing page. The root README remains the main viral page and complete source of truth.
-
-**Did you duplicate languages that already existed?**  
-No. Brainfuck, Whitespace, Befunge, LOLCODE, Chef, ArnoldC, and Rockstar remain as full modules. Expansion aliases such as `><>`, PATH, Whenever, Befunjit, and Brachylog v2 point to existing coverage instead of creating duplicate folders.
-
-**Are all 150 entries fully runnable on this machine?**  
-No. Many esolangs require niche interpreters. The repo keeps source artifacts and module READMEs so each language is represented cleanly without pretending every runtime is installed.
-
-**Is this a joke?**  
-Yes, but the commands that should run do run.
-
-**What makes this different from a random meme repo?**  
-Structure, docs, assets, runnable wrappers, direct links, and a clean separation between real tools and language showcase artifacts.
+- [ ] Add CI smoke checks for the portable Python demos.
+- [ ] Turn selected zoo exhibits into runnable tools.
+- [ ] Add more recorded terminal demos and runtime guides.
+- [ ] Build a browsable GitHub Pages gallery.
 
 ## Contributing
 
-Add languages, improve interpreters, upgrade screenshots, or turn zoo artifacts into runnable tools. Keep the joke sharp and the repo clean.
+Bring a new language, improve a runner, fix an example, or help an exhibit become a tool.
+
+1. Check [the index](#language-index) for existing coverage and aliases.
+2. Keep the source artifact and its documentation together in one module.
+3. Document the exact runtime, command and expected output. Say when a runner implements the behavior in another language.
+4. Run the examples you change and include the result in your pull request.
 
 ## License
 
-MIT. Use it, remix it, make the useless useful.
+[MIT](LICENSE). Use it, remix it, make the useless useful.
+
+<p align="center"><sub>Built by <a href="https://github.com/juniorrondini">Junior Rondini</a> &nbsp; · &nbsp; <a href="#quick-start">Back to the demos ↑</a></sub></p>
